@@ -1,0 +1,447 @@
+RUNBOOK - sym_pt: CROSS-SECTIONAL PAPER (12/8) AND LONGITUDINAL STUDY - ORDER AND EXACT SCRIPTS   2026-12-28 (v5)
+v5: section 0B added (raw data to the analysis-ready trees, both studies), from pipeline/0_README_longitudinal.txt
+(2026-11-05), the 1_preprocessing headers (md5s of 2026-12-28) and handoff_sandbox_rerun_2026-11-15_v3.txt,
+whose settled parts it now holds. v4: the prompts for new chats moved out to their own file (not project knowledge); the deviation log
+reference is v14. v3: v4 notebook run and committed; Table S1 and Figure 7 notes (1.4); parcels confirmed (1.3); Methods items
+and figure fixes (1.5); EXCLUDE_SES item closed (2.4); git commits; deviation log. v2: Tables 2 and 4 results added; grid collect done 12-26 11:55.
+Tags: [verified] = command output or files checked in the 2026-12-24/26 chat; [from: X] = read, not re-checked;
+[inferred] = reasoning. Supersedes, for the cross-sectional run order: handoff_LX_rerun_2026-12-21.txt (its
+section 2 still holds). For the longitudinal state it summarises handoff_longitudinal_new20_2026-12-24.txt.
+All paths are relative to /user_data/csimmon2/git_repos/sym_pt unless absolute.
+
+====================================================================================================
+0. RULES FOR BOTH TRACKS - READ FIRST
+====================================================================================================
+Data trees
+- Record tree /user_data/csimmon2/sym_pt: 4 mm FEAT, copes 1-19. pipeline/ track runs on it (4 mm, 12/12
+  cohort). NOT the manuscript source [from: memory #19].
+- Corrected tree /user_data/csimmon2/sym_pt_rerun ("new20"): 0 mm FEAT, contrast 20 = Words - Face added,
+  copes 1-19 otherwise unchanged; word ROIs use cope 20 [from: handoff v3 §1]. The paper uses this tree.
+- Layout in the corrected tree [from: handoff_longitudinal §3; LX chat ls output]:
+    cross-sectional rerun sessions: derivatives/fsl/loc_rerun/ + link loc -> loc_rerun, RERUN_DONE in loc_rerun
+    longitudinal v4 sessions (18): derivatives/fsl/loc/ as REAL folders, RERUN_DONE inside loc/
+  rerun_extract.py finds sessions by loc_rerun/RERUN_DONE, so the 18 stay out of every cross-sectional file.
+  Keep it that way. Count with find without -L (a glob on loc/RERUN_DONE also counts the 71 links).
+Subject info and params
+- pipeline/sub_info.csv is the file; repo-root sub_info.csv is a symlink to it [from: Dec 16 chat].
+- Two params.py: repo root (3b460c08...; skip_subs 017 027 084 091 095 096) used by D_liu/verified scripts and
+  rerun_extract.py; pipeline/params.py (09484888...; skip_subs 017) used by pipeline/ scripts, TFCE included.
+  Both read the same sub_info [verified: md5s and files, 12-24].
+How every rerun step is built
+- Record scripts run UNCHANGED; a dated wrapper swaps inputs, cohort and output folder from outside, the way
+  rerun_extract.py and rerun_harmonize.py do. No copies of record scripts [from: C.S.].
+- Each wrapper: plan (checks only, writes nothing) -> run/write; refuses to overwrite; writes one new folder;
+  md5 of the wrapper (and of what it wraps) checked on the cluster before running; new filename per version.
+- Mock-test in the sandbox before the cluster (stand-in modules where needed) [verified: steps 7-13;
+  from: handoff_LX_rerun §2 for steps 2-5].
+Harmonization (ComBat) - as finalized, do not reopen without Marlene
+- Univariate and RSA ROI fits include subjects excluded later from the stats: record 65, with LX 66 (the ten
+  excluded are in the fit) [verified 12-25: new20lx file, 66 subjects, all ten present]. Kept as finalized
+  on 12-25 (C.S.). Methods must say the ROI fits came before the exclusions [from: Oct 30 chat].
+- TFCE fit = the TFCE cohort (excluded subjects out): the TFCE scripts' own rule [verified: 02_harmonize.py].
+- Not harmonized: WTA, peak location, whole OTC (either parcel), LI [from: Jun 24 and Oct 30 chats].
+Session rules
+- ROI stats: controls' first session, patients' last; EXCLUDE_SES (sub-108,2) (sub-092,2) (sub-101,2) (sub-098,2).
+- TFCE and whole OTC: each subject's first post-op session [verified: lib_tfce.py].
+- Grid (Tables 2/4): controls min, patients max; checked: never picks a session the stats drop [verified 12-26].
+- Open (Dec 15 list): first post-op vs most recent for TFCE / whole OTC (V3 text says most recent).
+Random draws
+- The stats script's permutation tests share one random stream. Changing any input (e.g. LX in peaks/WTA)
+  shifts every later draw: fixed values (diff, d, omnibus chi2) stay identical; p and q move by a few
+  thousandths; a row near .05 can flip with no change in data. Example 12-25: house PPA control asymmetry
+  (paired) q .047 -> .051 with identical d [verified].
+Environment
+- Off campus: ssh -Y -C -J csimmon2@unix.andrew.cmu.edu csimmon2@mind.cs.cmu.edu [from: handoff_longitudinal §5].
+- Mac -> cluster: scp -O -J csimmon2@unix.andrew.cmu.edu <file> csimmon2@mind.cs.cmu.edu:<path>  [verified].
+  The cluster's own scp has no -O: run scp on the Mac [verified 12-26].
+- screen sessions live on the login node (vs, long); interactive srun shells have a one-day limit; jobs
+  submitted with sbatch do not depend on the shell [from: Dec 16 chat].
+- Check sinfo -p cpu,gpu -h -o '%P %C' before submitting; "allocated" = reserved, including your own shell.
+- Compute-node shells: eval "$(conda shell.bash hook)" before conda activate fmri.
+- Screen scrollback is short: tee to a log and tail <= 30 lines. tee overwrites: a rerun loses the first log.
+- pandas "bottleneck" UserWarning in the fmri env is harmless.
+- Git: commit scripts and notebooks by name; never git add -A (it would add the output folders).
+  Commits of 2026-12-26: 92f1d49 (the wrappers, notebook v3 and the scripts they wrap), 25bdddc (notebook v4,
+  executed) [verified: git output].
+- The Mac copy under ~/user_data/csimmon2/ is a 12-21 snapshot: upload from it only after checking the
+  file's md5 against the cluster (every upload on 12-24/26 matched) [verified].
+
+====================================================================================================
+0B. FROM THE SCANNER TO THE ANALYSIS-READY TREES (both studies)
+====================================================================================================
+Sources: pipeline/0_README_longitudinal.txt (2026-11-05) [from]; headers and md5s of pipeline/1_preprocessing
+[verified: preproc_dump_2026-12-28.txt, md5 22e0fb79...]; handoff_sandbox_rerun_2026-11-15_v3.txt §1-3 [from].
+
+B.1 Where things live
+- Raw: /lab_data/behrmannlab/hemi/Raw/sub-XXX/ses-NN/ anat/ (sub-XXX_ses-NN_T1w), func/ (task-loc_run-RR_bold
+  .nii.gz/.json, events.tsv written by 00a/00b), covs/ (*loc.mat stimulus logs; loc_blocktimes_* for 00b).
+- Record tree $S = /user_data/csimmon2/sym_pt (4 mm FEAT); corrected tree /user_data/csimmon2/sym_pt_rerun (B.5).
+- Code: pipeline/ (numbered steps, record and longitudinal); D_liu/verified/ (the extraction, WTA and stats
+  scripts the manuscript track wraps); sandbox/ (the rerun wrappers). ~/regcheck/: registration pictures.
+- A second deviation log exists in the repo, pipeline/longitudinal/deviation_log.txt [verified: folder
+  listing]. If it differs from deviation log v14, the two have diverged; this settles it:
+    md5sum /user_data/csimmon2/git_repos/sym_pt/pipeline/longitudinal/deviation_log.txt
+
+B.2 Stage 0: a session onto the cluster (manual) [from: README, Stage 0]
+1. Flywheel, Mac browser: tick the session -> Actions -> Download, only "nifti" and "source code" (json).
+   Check the nifti count first. Flywheel labels can be wrong (sub-101's second visit was "ses-01_1"): rename
+   to our ses-NN and leave a README_relabeled note.
+2. The *loc.mat files come from the stimulus PC, not Flywheel (only *loc.mat is needed; for sessions from the
+   faulty-refresh setup also loc_blocktimes_*).
+3. Mac terminal, in the folder holding the files:
+     SUB=101; SES=02; B=sub-${SUB}_ses-${SES}
+     mkdir -p ses-$SES/anat ses-$SES/func ses-$SES/covs
+     for f in *_func_bold_task_localizer_run_*.nii.gz; do r=$(echo "$f" | sed -E 's/.*_task_localizer_run_([0-9]+)_.*/\1/'); mv "$f" ses-$SES/func/${B}_task-loc_run-${r}_bold.nii.gz; mv "${f%.nii.gz}.json" ses-$SES/func/${B}_task-loc_run-${r}_bold.json; done
+     mv *_anat_T1w_acq_mprage_*.nii.gz ses-$SES/anat/${B}_T1w.nii.gz; mv *_anat_T1w_acq_mprage_*.json ses-$SES/anat/${B}_T1w.json
+     mv *loc.mat ses-$SES/covs/
+     find ses-$SES -type f | sort
+     scp -O -r ses-$SES csimmon2@mind.cs.cmu.edu:/lab_data/behrmannlab/hemi/Raw/sub-$SUB/
+   (off campus add -J csimmon2@unix.andrew.cmu.edu; -O because the cluster's SSH server cannot make folders in
+   the Mac's default SFTP mode).
+4. sub_info.csv row (the file must end in a newline). A LONGITUDINAL session also goes into EXCLUDE_SES in
+   the five pipeline/ files (3_harmonization/lib_stats.py, 4_analyses/02_stats_harmony.py,
+   4_analyses/08_bf_patient_vs_control.py, 5_figures/01_final_figures.ipynb, 5_figures/02_whole_otc_bayes.ipynb).
+Acquisition checks: every run 184 volumes, TR 2 s; slices as the first session (69 = whole brain; 27 = ROI and
+OTC analyses only).
+
+B.3 Preprocessing, pipeline/1_preprocessing (md5 prefixes of 2026-12-28) [verified: dump]
+  00a_mat2tsv_timing.py (9f46938a)  .mat -> events.tsv from the PLANNED schedule: onsets = block starts - first
+                                    + 8 s, 16 s blocks; codes 0 Face, 1 Word, 2 Scramble, 3 House, 4 Object;
+                                    --sub and --ses required.
+  00b_blocktimes2tsv.py (fe1d8354)  events from the ACTUAL block times (loc_blocktimes_*), category order from
+                                    the .mat: for the faulty-refresh sessions (KT 11/21, JF 11/30); on-time runs
+                                    agree with 00a within 0.01 s.
+  00b_prt2tsv_timing.py (255c9900)  BrainVoyager .prt -> events, for sessions with .prt files.
+  01_organize.py (e5719b56)         folders per session.
+  02_extract_confounds.sh (d2e12411) fsl_motion_outliers spike regressors (FD threshold 0.5, long_pt settings),
+                                    confound EVs in the first level.
+  03_convert_timing.py (041886f8)   events.tsv -> FSL 3-column timing files.
+  04_register_mirror.py (30d170f1)  ROI staging; anatomy -> MNI: controls FLIRT on the brain, patients FLIRT on
+  04_submit_anatomy_new.sh (1742e7f1) a hemisphere-aware mirrored brain; 12 dof both ways (anat2stand.mat).
+  05_create_fsf.sh (a9a387f4)       first-level FEAT designs from the template; standard = the first session's
+                                    T1w_brain; record smoothing 4 mm (deviation log §21).
+  06_submit_1stLevel_feat.sh (1be574fd), 06_spike_verification.sh (84935ab1)  submit FEAT; spike-file check.
+  07_register_to_first_session_func.sh (v3; 39671406)  LATER sessions only: FEAT's registration vs v2 (start from
+                                    the first session's functional, finish with FEAT's BBR); v2 kept only if its
+                                    BBR cost is lower by > 0.01 (deviation log §15). v2 backup copy: 18510807.
+  10_create_highlevel_fsf.sh (98025f86)  fixed-effects HighLevel per session (10_tmp_only.sh, 6b55c411: variant).
+  11_submit_highlevel_feat.sh (f8751cf8)  submit HighLevel.
+  12_register_highlevel.py (c8e38868), 12_submit_highlevel_register.py (541e3fa8)  _ses{first} links (HighLevel is
+                                    already in first-session anatomy space); 12_check_registration.sh (c0cfbd99):
+                                    QC, signal in the face search mask.
+  13_register2mni.py (eac3270e)     zstat1/cope1 -> MNI 2 mm with the first session's anat2stand.mat (*_mni files).
+  14_create_searchmasks.py (8e00d592)  Harvard-Oxford cortical 25% masks to native space (FLIRT, nearest
+                                    neighbour, no dilation), 0-indexed HO labels: face_FFA [37,38]; face_STS
+                                    [9,12]; house_PPA [33,34,35]; house_TOS [21,22]; object_LOC [21,22];
+                                    object_pF [38]; word_VWFA [37,38]; word_STG [8,9]; word_pSTG_liu [9]; evc
+                                    [23,31]. face_FFA and word_VWFA share anatomy by design (the contrast
+                                    separates them). Rewritten April 2026; masks made before that fix are suspect
+                                    [from: memory].
+  15_add_ppa_strict_searchmasks.py (d26fc9e0)  house_PPA_strict = HO 33 + 34 (no lingual): the paper's house parcel.
+Scope: run bare, 01-06, 11, 14 and 15 act on EVERY session (03 rewrites every timing file; 05 deletes and rewrites
+every 1stLevel.fsf). Session-scoped: 00a, 07, 10 (with XXX-NN), 12, 13. For a new longitudinal session use
+longitudinal/new_session.sh XXX NN with stages stage0 -> prep -> qc -> step07 -> highlevel -> finish (validate:
+read-only rebuild check); README road map steps 1-12 [from: README].
+
+B.4 From the trees to the analyses (folders as of 2026-12-28) [verified: listing]
+  2_extraction: 01_univariate, 02_multivariate, 03_liu_recreation, 04_peak_coords_mni, 05_selective_voxel_counts,
+    06_otc_rsm_rosenke, lib_tfce
+  3_harmonization: 01_add_scanner, 02_harmonize, 03_tfce (+ 03_submit_tfce.sh), lib_stats
+  4_analyses: 01_wta, 02_stats_harmony, 03_control_li, 04_marlene_grid, 05_marlene_lmm, 06_marlene_roi, 07_grid,
+    08_bf_patient_vs_control, 09_longitudinal, grid_cohort
+  5_figures: 01_final_figures, 02_whole_otc_bayes;  longitudinal: new_session.sh, session_steps.py, extract.py,
+    harmonize.py, 09_longitudinal.ipynb, 10_parcel_longitudinal.ipynb;  special_2026: new_session_KT_JF.sh,
+    qc_raw_epi(_v2).sh, trim_loc_runs.py
+  The manuscript track runs the D_liu/verified extraction and stats scripts and calc_peak_coords_mni through the
+  sandbox wrappers (section 1.2), and the pipeline/ TFCE scripts. Word ROIs: cope 13 on the record tree (kept,
+  Aug 2026), cope 20 = Words - Face on the corrected tree [from: memory; handoff v3 §1].
+
+B.5 How the corrected tree was built (November 2026) [from: handoff_sandbox_rerun_2026-11-15_v3 §1-3]
+- Decisions (C.S.): smoothing 0 mm (record 4 mm); MELODIC off; the record's registration copied in (sub-008
+  ses-02 takes its corrected reg.longitudinal); contrast 20 = Words - Face added; copes 1-19 unchanged. If FILM
+  cannot fit a run unsmoothed, that session's HighLevel uses its other runs: sub-004 ses-06 run-02, sub-087
+  ses-01 run-03, sub-095 ses-01 run-01, sub-097 ses-01 run-02 ("pinv(): svd failed" in film_gls; not memory, not
+  NaN or zero-variance voxels; cause unknown).
+- Scripts, sandbox/: rerun_prepare_v3.py (designs; plan / write), rerun_arrays.py (capped SLURM arrays),
+  rerun_fix_failed.py (HighLevel from the remaining runs, the 4 sessions above), rerun_wholeotc_extra.py (first
+  post-op sessions whole OTC needs), rerun_extract.py (links, MNI copies of copes 6-9, extraction, whole OTC),
+  rerun_harmonize.py (ComBat refit with the record's scripts and fit set), rerun_compact.py (compact copy).
+- Versions: P0 record processing, P1 no smoothing (new13), P2 no smoothing + cope 20 (new20, the paper's).
+  Cohorts then: A0 record (36/12/12), A1 without sub-010 (36/12/11); the paper's cohort is now 12/8 (section 1.1).
+- Checks that passed: all 202 rerun design matrices byte-identical to the record's; ComBat refit on record inputs
+  identical to the record's harmonized files (1256 univariate, 6906 RSA rows); whole OTC re-run on the record
+  tree identical (96 rows); sandbox A0 stats = D_liu/stats_results_harmonized_corrected_ptpt4.csv in every value;
+  whole OTC A0 = V3 to rounding.
+- Storage: the corrected tree is a compact copy (50.8 GB, 517,879 files + 440 links, every file checked against
+  the original while copying) without parameter and noise estimates, residuals or filtered data, so a new
+  first-level contrast needs FEAT again (~2-3 h). Bundles: /user_data/csimmon2/sym_pt_results_2026-11-15.tar.gz
+  and _part2 (also on the Mac).
+- Labels: resection type = the SURG dict copied from marlene_lmm.py; scanner = F_harmonization/sub_info_scanner.csv.
+
+====================================================================================================
+1. CROSS-SECTIONAL PAPER, 12/8
+====================================================================================================
+1.1 Cohort of record
+- 36 controls; 12 LH-intact (includes LX, sub-137); 8 RH-intact [verified: TFCE plan, grid plan, notebook].
+- Excluded: sub-017 (polymicrogyria); 027, 084 (control exclusions); 091, 095, 096 (age cap 23);
+  sub-010 (trauma); sub-075 ED, sub-076 JH (anterior temporal; control patients in Granovetter 2024);
+  sub-078 IT, sub-082 KB (anterior temporal only). KQ (sub-039) kept, pending review [from: notebook cell 2].
+- Whole OTC on the ventral parcel (Marlene's OK still open) [from: Dec 15 chat].
+- Control left-vs-right tests: independent groups, as the manuscript states (Dec 9) [from: Dec 15 chat].
+
+1.2 Order of steps (rebuild, or add a patient)
+Steps 1-6 were run for LX on 12-21 [from: handoff_LX_rerun_2026-12-21 §2]; steps 7-13 on 12-24..26
+[verified]. Everything runs from sandbox/ in the fmri env.
+
+ 1  sub_info row in pipeline/sub_info.csv (group, intact_hemi, sex, age).
+ 2  FEAT on the corrected tree, unsmoothed + cope 20.
+      sandbox/rerun_prepare_lx_v2.py (md5 709882a5...) imports rerun_prepare_v3.py unchanged
+      (f1c25fe355b305224b518db107379d05): plan, write, submit (partition gpu if cpu is full).
+      Cost: first levels 15-20 min each, HighLevel ~44 min. Ends with RERUN_DONE.
+ 3  Links, MNI copies (copes 6-9; step 13 register_one) and whole OTC on the original mask:
+      sandbox/rerun_extract.py links | mni job | wotc job  -> rerun_extract/wotc_lx/ (superseded by step 9).
+ 4  Extraction, word ROIs on cope 20: rerun_extract.py uni and rsa -> rerun_extract/uni_lx20, rsa_lx20.
+      Check 0a: non-LX rows equal uni_new20 / rsa_new20 (1316 / 7236); LX 11 / 60.
+ 5  Harmonize + stats (paired control tests) + compare vs 11/8:
+      sandbox/lx_harmonize_stats_2026-12-21.py (reuses rerun_harmonize.py 37f0f390... and
+      catall_harmonize_stats_2026-12-09.py 830e0334421b4ade2d5a62bba9a06397 unchanged)
+      -> rerun_harmonize/new20lx/ and lx_12-8_2026-12-21/stats_results_lx_12-8.csv.
+      Check: today's ComBat on new20 inputs = rerun_harmonize/new20 exactly. vs 11/8: 174 rows, 0 sig changes.
+ 6  (12-21) peak location, WTA and TFCE were not covered by step 5: steps 7-8.
+ 7  TFCE (Figure 7, Table S1) - never run on new20 before 12-24.
+      sandbox/tfce_lx_12-8_2026-12-24.py (d981851951a81d8503d62181b83706bd)
+        python tfce_lx_12-8_2026-12-24.py plan
+        python tfce_lx_12-8_2026-12-24.py write
+        PART=gpu bash tfce_lx_12-8/submit_tfce.sh          (harmonize job, then 8 array tasks)
+        python tfce_lx_12-8_2026-12-24.py collect
+      Wraps, unchanged: pipeline/3_harmonization/02_harmonize.py (c58a6d392d0d7e368c77d8dea3e8377d) tfce();
+      pipeline/3_harmonization/03_tfce.py (76356be6f0a71290eaeeb8aeea925737); pipeline/2_extraction/
+      lib_tfce.py (08c6e13706f5b761e3ebbafacd942157); D_liu/verified/05_stats_harmony.py
+      (dd4843b9257b15356dbcb3c9e6aed23f) tfce_clusters(). Swapped: processed_dir -> sym_pt_rerun;
+      skip_subs + the five 11/8 patient exclusions; outputs -> sandbox/tfce_lx_12-8/. Masks built once.
+      Plan checks: 56 = 36/12/8, LX LH-intact, same subjects as the 12/8 stats, 224 zstat1_mni, covariates
+      (pipeline/outputs/F_harmonization/sub_info_scanner.csv; Verio 29, Prisma 27).
+      Cost: harmonize 28 s; each test ~14 min. Writes tfce_votc_harmonized/<cat>_<hemi>_pt_vs_ctrl/,
+      tfce_clusters_12-8.csv [verified].
+ 8  Peak location and WTA inputs with LX (Figure 4 and the stats' peak/WTA rows).
+      sandbox/peaks_wta_lx_2026-12-24.py (b0cdbba51402b1990790be5fbe0cde22): plan | run | check.
+      Wraps rerun_peaks_wta.py (b71faf051f7f2b7fa1fceb0131947555) stages unchanged (mni, wta, peaks);
+      output folder -> sandbox/rerun_more_lx/ (same file names: wta_nosmooth.csv, peaks_P2_nosmooth_c20.csv);
+      peaks read rerun_extract/uni_lx20/univariate_v1.csv. Stops if any non-LX subject would get MNI copies.
+      Check PASS: non-LX rows identical (1453 WTA, 1316 peaks); LX 13 / 11 rows [verified].
+      Note: the first run (00:06, 12-25) stopped in the peaks step, cause unknown (its log was overwritten);
+      the peaks step rerun alone completed and the check passed.
+ 9  Whole OTC on the ventral parcel, with LX.
+      sandbox/wotc_ventral_lx_2026-12-24.py (68de95d2277e8e712445cbcb1e50f600) wraps extract_ventral.py
+      (af45b9d7d7ff7487a2accb8889b3635d) unchanged: one new job name, the wotc_ventral masks
+      -> ventral_otc/wotc_ventral_lx/. Run with FSL sourced; < 1 min.
+      Check: otc_rsm_persubject.csv identical except LX's row [verified]. Its built-in check FAILS on
+      otc_rsm.csv by design: that file holds the script's own group stats (LX joins the LH group; it also
+      includes excluded patients; resampled values shift). The paper reads the per-subject file.
+10  The paper notebook's stats, v3 (record for step 11):
+      sandbox/sym_pt_paper_talk_12-8_ventral_v3_2026-12-25.ipynb (f07fed04fa9b5cb8f6408192837f1a69), made
+      from the 11/8 notebook sym_pt_paper_talk_11-8_ventral_v2_2026-11-25.ipynb (4cda58c6580b7717621d8227353e0a1d):
+      config (cell 2), Figure 1 rows (cell 8, LX added), output names _12-8; nothing else
+        jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 <notebook>
+      -> paper_talk_12-8_ventral_2026-12-25/ (stats_results_12-8.csv, figures). Ran 73 min, no errors.
+      Reproduces step 5 exactly in every fixed value; only random-draw columns differ [verified].
+11  Independent control tests (what the paper reports).
+      sandbox/independent_lx_12-8_2026-12-25.py (31ae2472612c8e0b0f9c59290f0dd8c2): plan | run.
+      Wraps independent_stats_2026-12-09.py (02447e6c00c9cf77185523526944dbf7) and its variant
+      05_stats_harmony_independent_2026-12-09.py (3cbb1e8a13f63255d0933f842de2a1db) unchanged; record =
+      step 10's stats_results_12-8.csv; merge stops if any non-control row moved. Then catall's compare()
+      11/8 -> 12/8. -> independent_12-8_2026-12-25/ (stats_results_current_independent_12-8.csv,
+      changes_12-8_vs_11-8_independent.csv). A few minutes [inferred].
+12  Tables 2 and 4 (laterality gradient grid), 11/8 and 12/8 runs.
+      sandbox/grid_lx_12-8_2026-12-25.py (7707caf6d02b3ce6e7d9ff708c9991b5)
+        python grid_lx_12-8_2026-12-25.py plan
+        python grid_lx_12-8_2026-12-25.py write
+        PART=cpu bash rerun_grid_12-8_2026-12-25/submit_grid.sh     (array 941097 on 12-26)
+        python grid_lx_12-8_2026-12-25.py collect               -> tables_2_4_by_version.csv
+      Wraps rerun_grid_v2.py (3d467cd817be091dabb1d42cca591365) run()/collect() and
+      pipeline/4_analyses/04_marlene_grid.py (ba18961fe533b3542d07b69fe99a35c9; age cap 23, primary_strict,
+      5000 perms, seed 0) with pipeline/4_analyses/grid_cohort.py (230e50c11437213101fa2894268a9df2: 017 027
+      084) + the five patient exclusions. collect reads the record run (link) only to pick V3's specs.
+13  Every paper figure and table, one notebook:
+      sandbox/sym_pt_paper_talk_12-8_ventral_v4_2026-12-26.ipynb (4da7a0e3bab4921446d2addd4959699c)
+        same nbconvert line as step 10 (in screen; ~75 min) -> paper_talk_12-8_ventral_v4_2026-12-26/
+      Ran 2026-12-26 from 11:56; its stats file is byte-identical to v3's [verified: cmp]; Figure 4, both
+      Figure 7 surfaces and the TFCE tables written on the cluster [verified]; committed executed (25bdddc).
+      Needs steps 7-9, 11 and 12 (collect) done first; the config cell prints ok/MISSING for every input,
+      and the Tables 2/4 cell stops the run if the grid table is missing.
+      v4 = v3 plus: Figure 4 in §3 reading rerun_more_lx peaks; TFCE section (01_final_figures cells
+      25-29, 31-32, md5 of 01: 2cc5a5d5a8004f133d2caf46708ea2ce; only the cluster-table path and _12-8
+      names changed); Tables 2 and 4 cell; independent control rows swapped in right after the stats cell
+      (checked against them), so every figure mark uses the independent tests.
+
+1.3 What makes what (v4)
+- Parcels: face_FFA, house_PPA_strict, object_LOC, word_VWFA for every ROI measure, peak location included
+  [verified 12-26: the stats' peak_distance levels; notebook config]. Whole OTC: ventral parcel. TFCE: VOTC masks.
+- Figure 1 patients: cell 8 (rows typed in; LX = P05 by scan age; LX's seizure/surgery ages NaN).
+- Figure 4 peak coordinates: §3 (moved from §6; same plot as 01_final_figures §4 cells 12-13).
+- ROI figures (peak selectivity, selective voxels, preferred-category similarity, between-category): §3.
+- Figure 7 TFCE surfaces + Table S1: §3 TFCE. Table S1 = the collapsed table (sum of sub-clusters, peak from
+  the highest-corrp sub-cluster, BH-FDR over the 8 category x hemisphere tests) plus the sub-cluster list.
+  Rendering floor 30 voxels (figure only; state in the caption); table floor 0.
+- Tables 2 and 4: end of §3, from step 12 (V3 sign convention; record column = V3 check).
+- Whole OTC (profiles, positions, typicality, consistency, arrangement): §4.
+- Table 1 Bayes: §5. Exact JZS BFs and BIC approximations (do not quote the BIC 1e-05 values); sampled
+  BF_incl (the values to quote); control evidence ratios.
+- The 11/8 update regenerated Figs 5, 6, 9 and 10 from this notebook and flagged Fig 4, Fig 7 and Tables 2/4
+  as not rerun [from: Dec 15 chat]. Check figure numbers against the manuscript before swapping images.
+
+1.4 What LX changed (12/8 vs 11/8) - for the numbers pass [verified unless tagged]
+- ROI stats as the paper reports them (independent control tests), 274 rows: 1 significance change, VWFA sum
+  selectivity (not used in the paper); 6 direction flips, all near zero (q > .9): geometry house_PPA_strict
+  LH-intact vs ctrl object-word; pt LH vs RH face-house, house-object, house-word; object_LOC pt LH vs RH
+  face-word; selective voxels LH-intact vs ctrl face_FFA. Peak location, WTA, preferred-category similarity:
+  no change.
+- With paired control tests (not the paper's): also house PPA control asymmetry .044 -> .051 (draws).
+- Whole OTC, ventral: arrangement LH-intact vs left controls p .054 -> .047 (borderline both ways; word the
+  sentence around the exact p). Unchanged in status: controls' hemispheres differ (p .0001); LH- vs RH-intact
+  do not (.93 -> .88); patients less consistent than same-side controls (p <= .002); lateralization
+  contrast .032 -> .035; LH-intact typicality -.056 -> -.059, BF .49 -> .55.
+- Table 1 Bayes: exact BFs, no label changes (36 patient contrasts inconclusive). Sampled patient BF_incl,
+  all still < 1: preferred-category similarity .026 -> .084; LO pair x group .043 -> .17; VWFA pair x group
+  .19 -> .54 (above 1/3: inconclusive); range .0028-.19 -> .0047-.54; divergence warnings 4 -> 13, 8 -> 25
+  (part may be sampling) [inferred]. Control evidence ratios all favour a difference (house 9.5 -> 11,
+  preferred-category similarity 8.9 -> 7.2; LX is not in these tests).
+- TFCE 12/8 (new20 never had TFCE): 34 clusters; no face cluster in either hemisphere or direction. By test:
+  house L ctrl>pt 3 clusters / 14 vox; house R ctrl>pt 11 / 441 (largest 195); object L ctrl>pt 5 / 389
+  (237); object R ctrl>pt 3 / 24; word R pt>ctrl 12 / 507 (290, peak [36, -46, -14]). The large clusters
+  are in the same three tests as the record (object L, house R, word R) [from: Jul 13 chat]. The word test
+  uses cope 9 (word vs all others), as the record did.
+- Table S1 (TFCE, BH-FDR over the 8 tests, the paper's rule) [verified: tfce_clusters_collapsed_12-8.csv]:
+    reportable: house R ctrl>pt 441 vox, q .008 (peak [32, -80, 26], LOC superior); object L ctrl>pt 389 vox,
+    q .023 ([-28, -42, -20], temporal fusiform posterior); object R ctrl>pt 24 vox, q .042 ([32, -42, -12],
+    temporal occipital fusiform); word R pt>ctrl 507 vox, q .003 ([50, -66, -12], LOC inferior; peak from the
+    highest-corrp sub-cluster). Not reportable: house L ctrl>pt 14 vox, q .061. Versus the record: the face L
+    cluster (31 vox, q .048) is gone, object R is new, object L 389 vs 1,229 vox (mostly TFCE on unsmoothed
+    maps) [from: Aug 10, Aug 15 chats; inferred].
+- Figure 7: gains show word R only; losses show house R and object L. Object R is not drawn: each of its
+  sub-clusters is under the 30-voxel rendering floor (cell 25); say so in the caption [verified: images].
+- Tables 2 and 4 (grid; columns record | 11/8 | 12/8; V3 signs). The record column reproduces V3 in all 16
+  cells, so the specifications are V3's. LX changes no significance in either table.
+    Table 2, peak selectivity, |LI| (binary):
+      LH ctrl vs RH ctrl        -0.38 p .578 | +2.12 p .002 | +2.15 p .002   (-0.36 .241 | +0.49 .095 | +0.50 .089)
+      LH-intact vs LH ctrl      +6.91 p .012 | +3.25 p .252 | +3.80 p .175   (+1.30 .037 | +0.88 .161 | +0.92 .126)
+      RH-intact vs RH ctrl      +4.95 p .131 | +8.41 p .011 | +8.41 p .011   (+0.98 .232 | +1.28 .099 | +1.28 .099)
+      LH-intact vs RH-intact    +3.01 p .463 | +0.16 p .960 | +0.74 p .817   (-0.08 .933 | -0.03 .968 | +0.01 .992)
+    Table 4, preferred-category similarity, |LI| (binary):
+      LH ctrl vs RH ctrl        +0.51 p .003 | +0.41 p .011 | +0.41 p .011   (+0.22 <.001 | +0.17 .002 | +0.17 .002)
+      LH-intact vs LH ctrl      -0.50 p .349 | -0.56 p .273 | -0.43 p .371   (-0.18 .108 | -0.18 .114 | -0.15 .175)
+      RH-intact vs RH ctrl      +1.02 p .066 | +0.30 p .581 | +0.30 p .581   (+0.18 .138 | -0.05 .635 | -0.05 .635)
+      LH-intact vs RH-intact    -0.10 p .882 | +0.17 p .783 | +0.30 p .630   (-0.06 .671 | +0.08 .543 | +0.12 .383)
+  The change from V3 comes from new20 and the cohort, not LX. The change log's flag holds at 11/8 and 12/8:
+  the peak-selectivity gradient moves from LH-intact to RH-intact and controls [from: results_change_log
+  V3_to_11-8 §5]. These values fill that log's "NEW: NOT RERUN" cells for Tables 2 and 4.
+
+1.5 Open for the paper
+- Numbers pass after 12/8: Results, Table 1, Discussion, Introduction; captions still give older n's
+  (12/8 is 36 / 12 / 8). Source for every number: the v4 outputs.
+- Methods: no smoothing (0 mm) and contrast 20 (Words - Face) for the word ROIs, the corrected tree; the
+  record track's 4 mm (deviation log §21) is not the paper's [from: handoff v3 §1; deviation log v13 §24.1].
+- Methods: house_PPA_strict for peak location too, if the text still says house_PPA (Sep 12 note).
+- Figure 7: fix the panel titles, which read "LEFTH" / "RIGHTH" (the cell builds hemi_full.upper() + 'H');
+  caption: 30-voxel rendering floor, object R in Table S1 only.
+- Methods sentence: ROI ComBat fits include the later-excluded subjects; TFCE fit uses the TFCE cohort.
+- LX, Figure 1: the 12-16 deviation draft records surgery at 8 months and a revision at ~2 years [from:
+  deviation_log_entries_KT_JF_LX_2026-12-16_draft.txt, from C.S.]; seizure-onset age still unknown; both
+  NaN in cell 8 until confirmed. LX is a hemispherotomy (the draft says hemispherectomy: correct when
+  pasting) [from: memory #22; handoff_LX §5]. Cell 6 labels the HEMI group "hemispherectomy".
+- LX age 16 in sub_info (documents call it a placeholder; C.S.: not in question) [from: handoff_LX §5].
+- LX day-2 runs (05-07, 12-15) not processed; HighLevel uses runs 01-04 [from: deviation draft B].
+- Text claims to check: "patient interactions favour their absence" (VWFA now inconclusive); the whole-OTC
+  arrangement sentence; any claim resting on a q near .05.
+- Marlene: ventral parcel OK; KQ review; IT/KB surgery type; session rule; Fig 2 example (representative
+  anatomy, 01 §3); ICV request (handoff_LX 12-18 §6).
+- Deviation log: done, deviation_log_v14_2026-12-28.txt (sections 22-25 new since v12; md5 f5b756e3...).
+- Marlene's pending analyses (6)-(10): patient rVWFA vs left controls; age at surgery and age at first seizure
+  as moderators; normalizing patient-vs-patient comparisons to controls; variance reduction [from: memory].
+- pipeline/ state: restore from outputs/snapshot_noLX_20261216/ or keep LX [from: handoff_LX §5].
+
+====================================================================================================
+2. LONGITUDINAL STUDY
+====================================================================================================
+2.1 State [from: handoff_longitudinal_new20_2026-12-24.txt unless tagged]
+- Goal: move the longitudinal analysis onto new20 (0 mm, cope 20 for word ROIs), as the paper uses.
+- Today's longitudinal outputs, pipeline/outputs_longitudinal/, come from the record tree (4 mm, word cope 13):
+  longitudinal/extract.py line 61 [verified there].
+- FEAT on new20 is DONE for 18 sessions: sandbox/rerun_prepare_v4.py (a26ab110efee624205569c8bc34dadc6; a copy
+  of v3's design functions, identical by AST; capped arrays; cleanup on). Files: sandbox/rerun_longi/.
+    OTC      004 ses-02 (runs 01,02,04), ses-03 (01-05), ses-05 (01-03); 021 ses-01 (01-03; pre-op, the anchor);
+             066 ses-03 (01-04); 090 ses-03 (01,03,04,06,07); 092 ses-02 (01-03); 098 ses-02 (01-04);
+             101 ses-02 (01-04)
+    controls 018 ses-03, 068 ses-03 (anchor ses-02 for both); 022 ses-02 (02,03 only); 025 ses-02, ses-03;
+             052, 058, 062, 064 ses-02
+  sub-108 ses-02 failed (run-01 film_gls); sub-108 is dropped from the longitudinal study, not fixed.
+- Registration copied from the record's reg/: JF 066 ses-03 step07 v2 (FEAT original in reg.bak_20261216);
+  BI 098 ses-02 v2 (reg.bak_20261109); BN 101 ses-02 step07 v1 (reg.bak_20261103; moving 092/108/101 ses-02
+  to the v3 rule is open item 18.2); 004 ses-05 = flagged FEAT registration failure, use undecided;
+  26 control runs and 004 ses-02/03, 092 ses-02 restored to FEAT originals on 11-02.
+- Every session registers to the subject's first session in sub_info [from: memory].
+
+2.2 Next steps, in order (wrap, do not copy)
+ a  MNI copies: pipeline/1_preprocessing/13_register2mni.py register_one with processed_dir = sym_pt_rerun,
+    for the 18. Open: which copes (record longitudinal sessions have all 38; corrected tree has 6-9 only).
+ b  Extraction: a wrapper importing longitudinal/extract.py unchanged that sets each 2_extraction script's
+    BASE_DIR to sym_pt_rerun and its word_* entries to (20, False), reads search masks and PPA/LO parcels from
+    the record (anchors' derivatives/rois/ are probably not in the corrected tree), writes a NEW folder
+    (e.g. pipeline/outputs_longitudinal_new20/), runs full (~2-3 h) for OTC + controls (not nonOTC, not
+    sub-137, not sub-108); check whether sub-010 is in sub_info. Check: sessions also in the cross-sectional
+    new20 extraction match it except PPA/LO. First run this read-only grep:
+      cd /user_data/csimmon2/git_repos/sym_pt/pipeline && grep -n -E "BASE_DIR *=|processed_dir|CONTRASTS *=|ROIS *=|'word_|OUTPUT_(DIR|NAME|CSV) *=|INPUT_CSV *=|add_argument|outputs_longitudinal|^(S|OUT|PIPE) *=" 2_extraction/03_liu_recreation.py 2_extraction/04_peak_coords_mni.py longitudinal/harmonize.py | cut -c1-170
+ c  Harmonization: the same kind of wrapper around longitudinal/harmonize.py (batch = scanner, as before),
+    pointed at the new folder.
+ d  A new dated copy of 09_longitudinal.ipynb reading the new folder.
+ e  Deviation log entry: v4, the loc/ layout, the sub-108 failure.
+
+2.3 Adding a new longitudinal session (record pipeline) [from: memory; pause note]
+- pipeline/longitudinal/new_session.sh. Sessions from the faulty stimulus setup need events from actual block
+  times: 1_preprocessing/00b_blocktimes2tsv.py, not 00a (special script used for KT/JF:
+  pipeline/special_2026/new_session_KT_JF.sh). Timing fault: refresh misread at launch (7-10 ms vs 16.67 ms),
+  images 1.37-1.85 s, blocks 22-30 s; verified on KT (11/21) and JF (11/30); EB Dec 2025 clean; LX had the fix.
+- KT (sub-090) ses-03: runs 01, 03, 04, 06, 07 (run-05 trigger ~1 TR late; run-02 FILM failed); FEAT
+  registration kept. JF (sub-066) ses-03: runs 01-04, step07 v2. Runs not trimmed; npts per run.
+  Ages 20.55 / 22.75 approximate.
+
+2.4 Open
+- CLOSED 2026-12-26: EXCLUDE_SES ('sub-090', 3) ('sub-066', 3) is in all 5 pipeline/ files [verified]. The check:
+    cd /user_data/csimmon2/git_repos/sym_pt/pipeline && grep -c "('sub-090', 3), ('sub-066', 3)]" \
+      3_harmonization/lib_stats.py 4_analyses/02_stats_harmony.py 4_analyses/08_bf_patient_vs_control.py \
+      5_figures/01_final_figures.ipynb 5_figures/02_whole_otc_bayes.ipynb
+  (01_final_figures has them [verified 12-26]. The manuscript-track notebook does not need them: those
+  sessions are not in the new20 cross-sectional files [inferred: layout rule in §0].)
+- Raw READMEs for KT/JF ses-03; exact KT/JF ages from Flywheel; paste the deviation draft.
+- Caveats for Marlene: KT/JF ses-03 have more data than ses-01; KT runs 04/06/07 share the practice order.
+- Sensitivity excluding the three protocol-change subjects; Methods smoothing statement [from: memory].
+- Control callbacks, priority order: sub-094, 083, 022, 068, 064, 062, 052; BN and FO cannot be matched well
+  (2.7-3.8 y); best trio 094+064+085 (1.1 y), pair 052+022 (1.3 y); 001/035/036 last-resort [from: memory].
+
+====================================================================================================
+3. OUTPUT MAP (sandbox/)
+====================================================================================================
+rerun_harmonize/new20lx/          harmonized univariate + RSA with LX (66 subjects in the fit)
+lx_12-8_2026-12-21/               12-21 stats (paired) and its compare vs the talk's 11/8
+tfce_lx_12-8/                     12/8 TFCE: combat_*, fits, tfce_votc_harmonized/, tfce_clusters_12-8.csv
+rerun_more_lx/                    peaks and WTA with LX (same names as rerun_more/)
+ventral_otc/wotc_ventral_lx/      whole OTC, ventral parcel, with LX
+paper_talk_12-8_ventral_2026-12-25/   v3 notebook outputs (stats_results_12-8.csv = record for step 11)
+compare_12-8_vs_11-8_2026-12-25/  paired-stats compare (all measures)
+independent_12-8_2026-12-25/      the paper's stats (independent control tests) and LX's effect on them
+rerun_grid_12-8_2026-12-25/       Tables 2/4 runs (11/8, 12/8) and tables_2_4_by_version.csv
+paper_talk_12-8_ventral_v4_2026-12-26/  v4 notebook outputs: every figure and table
+Record, for comparison only: /user_data/csimmon2/sym_pt/group_results/tfce_votc_harmonized (4 mm TFCE,
+08-09, read by 05_stats_harmony's TFCE_DIR); rerun_more/, rerun_grid/, independent_11-8_2026-12-09/,
+paper_talk_11-8_ventral_2026-11-24/ (the 11/8 baselines).
+
+====================================================================================================
+4. LESSONS FROM 12-24/26
+====================================================================================================
+- Search earlier chats before proposing anything: the fit-set mismatch (Oct 30), what is harmonized
+  (Jun/Oct), the mask orientation check (Aug 29: votc_l mean MNI x -31.4, do not re-check) were all settled.
+- A whole-file "identical except LX" check only holds for per-subject outputs; group-level files move.
+- Do not anchor on the dated manuscript for which scripts are current; anchor on this runbook.
+- One dependency to remember: step 11's record is step 10's stats file; v4 reruns the same stats and checks
+  they match before swapping in the independent rows.
+- Every upload from the Mac copy matched the cluster's md5 on 12-24/26; keep checking before writing a wrapper.

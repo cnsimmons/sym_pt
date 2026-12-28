@@ -1,5 +1,12 @@
-DEVIATION LOG - sym_pt longitudinal pipeline                      2026-11-11 (v12)
+DEVIATION LOG - sym_pt longitudinal pipeline                      2026-12-28 (v14)
 ================================================================================
+v14 = v13 (md5 782ba3a78ee51775aede2795c19d23eb) with one change: the run-order reference below names the
+latest runbook instead of a version. v13 replaced deviation_log_v12_2026-11-11.txt (md5
+9fb5f1819c3c890a5c9acd5b8ac809ae); sections 0-21 are v12 unchanged. New in v13: section 22 (KT and JF ses-03) and 23 (LX ses-01, record track), pasted from
+deviation_log_entries_KT_JF_LX_2026-12-16_draft.txt with the corrections marked; 24 (the cross-sectional
+paper on the corrected tree, 12/8, 2026-12-21..26); 25 (longitudinal sessions on the corrected tree:
+FEAT for 18, 2026-12-21/22). Run order and scripts: the latest runbook_sym_pt_cross-sectional_and_longitudinal_*.txt.
+v12 header, kept:
 Replaces deviation_log_2026-11-10_v10.txt (same day; v11 adds section 19, BI =
 sub-098 ses-02, and moves the parcel section to 20). Sections 0-18 are v9 unchanged.
 New since v9: section 19 (2026-11-09: BI = sub-098 ses-02 added) and section 20
@@ -987,3 +994,148 @@ New session, rerun: extract.py add XXX NN -> add to SCANNER_ADDED if the
   aside -> run harmonize.py -> guard. A later session of an existing patient (in
   EXCLUDE_SES) leaves the fit unchanged; a new patient changes it.
 Open: point 09_longitudinal.ipynb at the harmonized files.
+
+
+22. KT (sub-090) AND JF (sub-066) ses-03: LOCALIZER TIMING AND PROCESSING (sessions 2026-11-21, 2026-11-30)
+--------------------------------------------------------------------------------
+(Pasted from the 2026-12-16 draft, part A; its tags: [verified] = checked on 2026-12-15/16.)
+What happened
+- The stimulus script misread the screen refresh at startup, so images were held too long. Blocks ran
+  22-30 s instead of 16 s, and each next block started at once: ~0.02 s of fixation between blocks
+  in every run except KT run-03 (1.9 s) [verified: 00b output]. Only the 8 s before the first block
+  is fixation-only in those runs.
+
+Deviations from the standard longitudinal procedure
+1. Events from 1_preprocessing/00b_blocktimes2tsv.py (actual block onsets and durations from
+   covs/loc_blocktimes_*), not 00a's planned schedule. 00b confirmed each log matches its .mat
+   within 2 ms, and FEAT's timing files carry the real durations (22.1-27.2 s) [verified].
+2. Runs not trimmed; FEAT npts set to each run's volume count. Lengths: KT 184 (runs 01, 03, 04),
+   200 (run-06), 192 (run-07); JF 184 (run-01), 210 (runs 02-04) [verified]. The longer scans
+   contain stimulus blocks that 184 volumes would cut [verified: last block ends].
+3. Processed with pipeline/special_2026/new_session_KT_JF.sh, a copy of longitudinal/new_session.sh
+   that differs only in: session guard (090:03, 066:03), no 00a in stage0, prep stops unless every
+   scan has a 00b events file, per-run npts, script name in NEXT lines [verified: diff; stub tests].
+4. Pairing .mat -> scan confirmed by timing: gaps between scan starts matched gaps between laptop
+   triggers within 0.5 s for every kept run [verified].
+
+Exclusions (KT)
+- Flywheel run_05 (series 28): cut scan (~1/3 length), not uploaded. Probably the aborted launch
+  logged as loc_blocktimes_KTloc1 (no .mat), not certain [inferred].
+- Raw run-05 (Flywheel run_06, KTloc6loc.mat): trigger ~1.8 s later relative to its scan start than
+  the other runs on its laptop, likely one TR [verified: residual; inferred: cause]. Moved to
+  func_excluded/.
+- Raw run-02 (Flywheel run_02, KT2loc.mat): FEAT's FILM failed twice at the same point
+  ("pinv(): svd failed", 31%) [verified]. Moved to func_excluded/ (Raw) and loc_excluded/ (derivatives).
+- KT keeps 5 runs: 01, 03, 04, 06, 07. Runs 04, 06, 07 share the practice stimulus order.
+
+Registration (step07 v3, rule: v2 only if its BBR cost is lower by > 0.01)
+- JF: v2 installed for all 4 runs. FEAT's cost up to 0.985 vs v2 ~0.69 (ses-01's own runs
+  0.686-0.690); FEAT's run-01 was 26.6 mm from v2. Blind visual check agreed with v2 for all 4
+  [verified: step07 output; from: C.S.]. HighLevel used the new transforms (new r 0.99-1.00, old
+  0.17-0.24) [verified].
+- KT: FEAT kept for all 5 runs (v2 cost equal to 3 decimals, 0.1-0.65 mm apart) [verified].
+
+QC
+- Motion: KT 0.04-0.06 mm, JF 0.08-0.11 mm [verified].
+- Checkpoint C: KT all |z| < 20, similarity to ses-01 r 0.18-0.55. JF cope1 -21.5 and cope3 21.0
+  vs ses-01 -15.6 and 17.4; ratio consistent with ses-03's larger amount of data
+  (sqrt(814/552) = 1.21) [verified: ranges; inferred: explanation].
+- FEAT's "design matrix rank deficient" warning appears in these runs and in 158 of 353 first-level
+  runs dataset-wide; not specific to these sessions [verified: count].
+- File guard: flagged other sessions' 1stLevel.fsf and timing files rewritten by LX's bare steps
+  03/05 (and KT's own HighLevel, in JF's window); content identical to FEAT's stored copies
+  (checked sub-090 ses-01) [verified].
+
+Open
+- sub_info.csv rows and EXCLUDE_SES entries (5 files, not 09_longitudinal) for both sessions.
+  (v13: rows added 2026-12-16 [from: pause note]; EXCLUDE_SES present in all 5 files [verified 2026-12-26].)
+- Amount of data differs from ses-01 (more volumes per run, KT 5 runs) - for the run-count /
+  amount-of-data literature check.
+
+
+23. LX (sub-137) ses-01: NEW CROSS-SECTIONAL PATIENT, RECORD TRACK (sessions 2026-12-14, 2026-12-15)
+--------------------------------------------------------------------------------
+(Pasted from the 2026-12-16 draft, part B, with the two v13 notes; its tags: [verified] = checked on 2026-12-15/16.)
+- Right hemispherotomy (hemimegalencephaly) at 8 months, revision at ~2 years; intact left hemisphere;
+  seizure-free since [from: C.S.]. (v13: the 12-16 draft said hemispherectomy; corrected to hemispherotomy
+  [from: C.S., memory #22; handoff_LX_rerun_2026-12-21 §5].) Group OTC, as for the other hemispherectomy
+  patients [from: OTC classification note].
+- 2026-12-14: 4 localizer runs; underwired bra worn. Raw-EPI QC (first 184 volumes) vs clean 2026
+  sessions: rel_mean 0.09-0.12 mm, y-jitter 0.05-0.06 mm, tSNR 52-55 (BN 51.9, BI 51.0, FO 34.8)
+  [verified]. FEAT motion 0.09-0.11 mm [verified].
+- 2026-12-15: MPRAGE repeated (used, anat/); 12-14 MPRAGE kept in anat_20261214/ (not read by
+  the pipeline). 3 more localizer runs collected; laptop files not yet copied.
+- Stimulus script had the refresh fix (ifi = 1/60): blocks on time, last block 359.8 s [verified].
+  Events from 00a.
+- Scans ran 190 volumes; after 368 s the screen showed the end message, then the laptop desktop
+  [verified: script lines 409-429]. Runs trimmed to 184 volumes with special_2026/trim_loc_runs.py
+  (data identical, verified per run); originals in func_full/ [verified].
+- Run 1's .mat was saved as LCloc1loc.mat (subject typed "LC"); LXloc2loc.mat was missing from the
+  first copy and added later [verified].
+- HighLevel built from day-one runs 01-04 only, for now [verified: HighLevel.fsf npts 4].
+
+Open
+- Runs 05-07 (12-15): laptop files, trim, events, FEAT; whether they enter HighLevel.
+- sub_info age is a placeholder (16). (v13: C.S., 2026-12-21: not in question [from: handoff_LX §5].)
+- Run-count decision (7 runs would exceed every other patient; next highest 5).
+
+
+24. CROSS-SECTIONAL PAPER ON THE CORRECTED TREE, 12/8 COHORT (2026-12-21..26)
+--------------------------------------------------------------------------------
+Tags: [verified] = command output in the 2026-12-21 or 2026-12-24/26 chats; [from] = file or earlier chat.
+Scope: the paper's data, /user_data/csimmon2/sym_pt_rerun (0 mm FEAT; contrast 20 = Words - Face for the
+word ROIs; copes 1-19 otherwise as the record). Every step wraps record scripts unchanged; run order, commands,
+md5s and outputs are in the runbook, section 1.2.
+24.1 Processing differs from the record track and from section 21
+  - Smoothing 0 mm and cope 20 for the word ROIs (decided 2026-11, C.S.) [from: handoff v3 §1]. Section 21's
+    "every first-level FEAT design uses 4.0 mm ... Methods: confirm they say 4 mm" describes the record
+    track; the paper's Methods must state 0 mm and cope 20.
+24.2 LX added (12/8): 36 controls, 12 LH-intact, 8 RH-intact; exclusions unchanged (017; 027, 084; 091, 095,
+    096 by age cap; 010; 075, 076, 078, 082) [verified]. FEAT 2026-12-21 (runs 01-04, as section 23).
+24.3 Harmonization, kept as finalized (C.S., 2026-12-25): univariate and RSA ROI fits include subjects excluded
+    later (66 with LX; all ten excluded subjects are in the fit) [verified]; the TFCE fit uses the TFCE cohort
+    (56), the TFCE scripts' own rule [verified]. Methods must describe both. Not harmonized: WTA, peak
+    location, whole OTC, LI [from: Jun 24 and Oct 30 chats].
+24.4 TFCE run on the corrected tree for the first time (2026-12-24): pipeline/3_harmonization/02_harmonize.py
+    tfce() and 03_tfce.py, unchanged, through tfce_lx_12-8_2026-12-24.py. Two departures from running 03 as one
+    loop: its 8 tests ran as 8 array tasks, and the two VOTC masks were built once by 03's own function (checked
+    equal to the harmonized masks) [verified]. The manuscript's TFCE until now was the record's 4 mm run
+    (group_results/tfce_votc_harmonized, 2026-08-09) [verified: 05_stats_harmony TFCE_DIR].
+24.5 Peaks and WTA with LX (2026-12-25): the first run stopped in the peaks step (cause unknown; its log was
+    overwritten by a second run's tee); the peaks step rerun alone completed; non-LX rows identical to
+    rerun_more/ [verified].
+24.6 Whole OTC, ventral parcel, with LX (2026-12-24): the wrapper's own check fails on otc_rsm.csv by design
+    (group statistics; includes excluded patients; resampled values shift). The per-subject file the paper
+    reads is identical except LX's row [verified].
+24.7 Control left-vs-right tests: independent groups (decided 2026-12-09 [from: Dec 15 chat]); 12/8 run with
+    independent_lx_12-8_2026-12-25.py; the v4 notebook swaps those control rows in after checking every other
+    row equals its own stats run [verified].
+24.8 Figure 1: LX's seizure-onset and surgery ages are NaN placeholders in the notebooks (v3, v4). Surgery is
+    recorded in section 23 (8 months; revision ~2 years); seizure onset is not yet known.
+24.9 Random draws: the stats script's permutation tests share one random stream; with LX in the peak and WTA
+    inputs every later draw shifts. Fixed values identical, p and q move by a few thousandths (house PPA control
+    asymmetry, paired: q .047 -> .051 with identical d) [verified].
+24.10 LX's effect on the results: runbook section 1.4 (no significance change in any measure the paper uses
+    with the independent control tests; whole-OTC arrangement LH-intact vs left controls .054 -> .047; Table 1
+    VWFA pair x group BF_incl .19 -> .54; TFCE and Tables 2/4 values listed there) [verified].
+
+
+25. LONGITUDINAL SESSIONS ON THE CORRECTED TREE: FEAT FOR 18 (2026-12-21/22)
+--------------------------------------------------------------------------------
+Tags as in the source: [from: handoff_longitudinal_new20_2026-12-24.txt], which verified them in the 12-21/22 chat.
+25.1 Script: sandbox/rerun_prepare_v4.py (md5 a26ab110efee624205569c8bc34dadc6), a COPY of rerun_prepare_v3.py's
+    design functions (identical by AST), not a wrapper; fixed list of 19 sessions; capped arrays (at most 10
+    running; submit_capped.sh edited from 20, backup submit_capped.sh.bak_20261221); cleanup on
+    (filtered_func_data and res4d removed after each HighLevel). Files: sandbox/rerun_longi/.
+25.2 Result: 18 of 19 sessions have RERUN_DONE. sub-108 ses-02: run-01 first level FAILED in film_gls (task 35,
+    exit 1); sub-108 is dropped from the longitudinal study, so it is not being fixed (C.S.).
+25.3 Layout: v4 wrote derivatives/fsl/loc/ as REAL folders (RERUN_DONE inside loc/), not loc_rerun/ plus a link,
+    the tree's convention. Not deliberate. Effect, to keep: rerun_extract.py finds sessions by
+    loc_rerun/RERUN_DONE, so these 18 stay out of every cross-sectional file.
+25.4 Registration: each run's record reg/ copied in. JF 066 ses-03: step07 v2 (FEAT original in reg.bak_20261216);
+    BI 098 ses-02: v2 (reg.bak_20261109, section 19); BN 101 ses-02: step07 v1 from 11-03 (reg.bak_20261103,
+    section 14; moving 092/108/101 ses-02 to the v3 rule is open item 18.2); 004 ses-05: the flagged FEAT
+    registration failure, use undecided (sections 0, 12); 26 control runs and 004 ses-02/03, 092 ses-02: FEAT
+    originals restored on 11-02 (section 8).
+25.5 Next (runbook section 2.2): MNI copies; extraction and harmonization wrappers around longitudinal/extract.py
+    and longitudinal/harmonize.py, unchanged, writing a new folder; a new copy of 09_longitudinal.ipynb.
