@@ -1,0 +1,145 @@
+measure,comparison,comparison_name,spec,beta,p,n_group_a,n_group_b,role,paired,age_cap,roi_set,drop_word,dv_transform
+peak_z,1,A = LH ctrl        B = LH-intact pt,binA  word+face | house+object,1.0821824371933324,0.07238552289542091,36,12,primary,False,23.0,primary_strict,False,none
+peak_z,1,A = LH ctrl        B = LH-intact pt,binB  word | face+house+object,0.7892600927039289,0.2917416516696661,36,12,primary,False,23.0,primary_strict,False,none
+peak_z,1,A = LH ctrl        B = LH-intact pt,binC  word+face+house | object,2.043182514466821,0.0065986802639472104,36,12,primary,False,23.0,primary_strict,False,none
+peak_z,1,A = LH ctrl        B = LH-intact pt,cont  |LI| z>1.96,3.1949172022195795,0.11097780443911218,36,12,primary,False,23.0,primary_strict,False,none
+peak_z,1,A = LH ctrl        B = LH-intact pt,cont  |LI| z>2.33,2.8324835060892437,0.13977204559088183,36,12,primary,False,23.0,primary_strict,False,none
+peak_z,1,A = LH ctrl        B = LH-intact pt,rank  word>face>object=house,0.49227082784842846,0.07778444311137772,36,12,primary,False,23.0,primary_strict,False,none
+peak_z,1,A = LH ctrl        B = LH-intact pt,sign  LI toward lost side z>2.33,0.4924001890609707,0.7470505898820236,36,12,primary,False,23.0,primary_strict,False,none
+peak_z,1,A = LH ctrl        B = LH-intact pt,"sign  LI toward lost side, thr-free",0.5150767989223661,0.6750649870025994,36,12,primary,False,23.0,primary_strict,False,none
+peak_z,2,A = RH ctrl        B = RH-intact pt,binA  word+face | house+object,1.2827290915372807,0.10217956408718257,36,8,primary,False,23.0,primary_strict,False,none
+peak_z,2,A = RH ctrl        B = RH-intact pt,binB  word | face+house+object,2.2054051376703683,0.009998000399920015,36,8,primary,False,23.0,primary_strict,False,none
+peak_z,2,A = RH ctrl        B = RH-intact pt,binC  word+face+house | object,0.634702069018509,0.46230753849230155,36,8,primary,False,23.0,primary_strict,False,none
+peak_z,2,A = RH ctrl        B = RH-intact pt,cont  |LI| z>1.96,6.160213541040022,0.009798040391921616,36,8,primary,False,23.0,primary_strict,False,none
+peak_z,2,A = RH ctrl        B = RH-intact pt,cont  |LI| z>2.33,5.884110166024755,0.008398320335932814,36,8,primary,False,23.0,primary_strict,False,none
+peak_z,2,A = RH ctrl        B = RH-intact pt,rank  word>face>object=house,0.79514388679085,0.025994801039792043,36,8,primary,False,23.0,primary_strict,False,none
+peak_z,2,A = RH ctrl        B = RH-intact pt,sign  LI toward lost side z>2.33,3.6971711339981717,0.03579284143171366,36,8,primary,False,23.0,primary_strict,False,none
+peak_z,2,A = RH ctrl        B = RH-intact pt,"sign  LI toward lost side, thr-free",2.860913894104046,0.04039192161567687,36,8,primary,False,23.0,primary_strict,False,none
+peak_z,3,A = LH-intact pt   B = RH-intact pt,binA  word+face | house+object,-0.14831969828039604,0.8418316336732653,12,8,primary,False,23.0,primary_strict,False,none
+peak_z,3,A = LH-intact pt   B = RH-intact pt,binB  word | face+house+object,-0.42015446691112146,0.6044791041791642,12,8,primary,False,23.0,primary_strict,False,none
+peak_z,3,A = LH-intact pt   B = RH-intact pt,binC  word+face+house | object,-0.6111492564142686,0.5028994201159768,12,8,primary,False,23.0,primary_strict,False,none
+peak_z,3,A = LH-intact pt   B = RH-intact pt,cont  |LI| z>1.96,-1.0464771966250392,0.6444711057788443,12,8,primary,False,23.0,primary_strict,False,none
+peak_z,3,A = LH-intact pt   B = RH-intact pt,cont  |LI| z>2.33,-0.9749694061917218,0.6480703859228154,12,8,primary,False,23.0,primary_strict,False,none
+peak_z,3,A = LH-intact pt   B = RH-intact pt,rank  word>face>object=house,-0.11946564391197612,0.7108578284343131,12,8,primary,False,23.0,primary_strict,False,none
+peak_z,3,A = LH-intact pt   B = RH-intact pt,sign  LI toward lost side z>2.33,-0.33472233420186726,0.8472305538892222,12,8,primary,False,23.0,primary_strict,False,none
+peak_z,3,A = LH-intact pt   B = RH-intact pt,"sign  LI toward lost side, thr-free",-0.23256642897068325,0.8672265546890622,12,8,primary,False,23.0,primary_strict,False,none
+peak_z,4,A = RH ctrl        B = LH-intact pt  [crossed],binA  word+face | house+object,1.4310487898176651,0.027394521095780843,36,12,supplemental,False,23.0,primary_strict,False,none
+peak_z,4,A = RH ctrl        B = LH-intact pt  [crossed],binB  word | face+house+object,2.6255596045815035,0.0001999600079984003,36,12,supplemental,False,23.0,primary_strict,False,none
+peak_z,4,A = RH ctrl        B = LH-intact pt  [crossed],binC  word+face+house | object,1.2458513254327555,0.08758248350329934,36,12,supplemental,False,23.0,primary_strict,False,none
+peak_z,4,A = RH ctrl        B = LH-intact pt  [crossed],cont  |LI| z>1.96,7.206690737665005,0.0001999600079984003,36,12,supplemental,False,23.0,primary_strict,False,none
+peak_z,4,A = RH ctrl        B = LH-intact pt  [crossed],cont  |LI| z>2.33,6.859079572216514,0.0001999600079984003,36,12,supplemental,False,23.0,primary_strict,False,none
+peak_z,4,A = RH ctrl        B = LH-intact pt  [crossed],rank  word>face>object=house,0.9146095307028035,0.0009998000399920016,36,12,supplemental,False,23.0,primary_strict,False,none
+peak_z,4,A = RH ctrl        B = LH-intact pt  [crossed],sign  LI toward lost side z>2.33,-4.03189346819992,0.0065986802639472104,36,12,supplemental,False,23.0,primary_strict,False,none
+peak_z,4,A = RH ctrl        B = LH-intact pt  [crossed],"sign  LI toward lost side, thr-free",-3.093480323074765,0.008998200359928014,36,12,supplemental,False,23.0,primary_strict,False,none
+peak_z,5,A = LH ctrl        B = RH-intact pt  [crossed],binA  word+face | house+object,0.9338627389129677,0.20135972805438912,36,8,supplemental,False,23.0,primary_strict,False,none
+peak_z,5,A = LH ctrl        B = RH-intact pt  [crossed],binB  word | face+house+object,0.36910562579275563,0.6876624675064987,36,8,supplemental,False,23.0,primary_strict,False,none
+peak_z,5,A = LH ctrl        B = RH-intact pt  [crossed],binC  word+face+house | object,1.4320332580525559,0.09458108378324336,36,8,supplemental,False,23.0,primary_strict,False,none
+peak_z,5,A = LH ctrl        B = RH-intact pt  [crossed],cont  |LI| z>1.96,2.1484400055945905,0.3957208558288342,36,8,supplemental,False,23.0,primary_strict,False,none
+peak_z,5,A = LH ctrl        B = RH-intact pt  [crossed],cont  |LI| z>2.33,1.8575140998974788,0.4393121375724855,36,8,supplemental,False,23.0,primary_strict,False,none
+peak_z,5,A = LH ctrl        B = RH-intact pt  [crossed],rank  word>face>object=house,0.3728051839364568,0.2913417316536693,36,8,supplemental,False,23.0,primary_strict,False,none
+peak_z,5,A = LH ctrl        B = RH-intact pt  [crossed],sign  LI toward lost side z>2.33,-0.8271225232627017,0.6532693461307738,36,8,supplemental,False,23.0,primary_strict,False,none
+peak_z,5,A = LH ctrl        B = RH-intact pt  [crossed],"sign  LI toward lost side, thr-free",-0.7476432278931195,0.6072785442911418,36,8,supplemental,False,23.0,primary_strict,False,none
+peak_z,6,A = LH ctrl        B = RH ctrl       [paired],binA  word+face | house+object,-0.3488663526243154,0.4381123775244951,36,36,supplemental,False,23.0,primary_strict,False,none
+peak_z,6,A = LH ctrl        B = RH ctrl       [paired],binB  word | face+house+object,-1.8362995118775982,0.0009998000399920016,36,36,supplemental,False,23.0,primary_strict,False,none
+peak_z,6,A = LH ctrl        B = RH ctrl       [paired],binC  word+face+house | object,0.7973311890340815,0.13637272545490903,36,36,supplemental,False,23.0,primary_strict,False,none
+peak_z,6,A = LH ctrl        B = RH ctrl       [paired],cont  |LI| z>1.96,-4.011773535445423,0.010797840431913617,36,36,supplemental,False,23.0,primary_strict,False,none
+peak_z,6,A = LH ctrl        B = RH ctrl       [paired],cont  |LI| z>2.33,-4.026596066127229,0.0065986802639472104,36,36,supplemental,False,23.0,primary_strict,False,none
+peak_z,6,A = LH ctrl        B = RH ctrl       [paired],rank  word>face>object=house,-0.4223387028543677,0.04459108178364327,36,36,supplemental,False,23.0,primary_strict,False,none
+peak_z,6,A = LH ctrl        B = RH ctrl       [paired],sign  LI toward lost side z>2.33,4.524293657260888,0.0001999600079984003,36,36,supplemental,False,23.0,primary_strict,False,none
+peak_z,6,A = LH ctrl        B = RH ctrl       [paired],"sign  LI toward lost side, thr-free",3.6085571219971713,0.0001999600079984003,36,36,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,1,A = LH ctrl        B = LH-intact pt,binA  word+face | house+object,0.19287227620630204,0.06898620275944811,36,12,primary,False,23.0,primary_strict,False,none
+distinctiveness,1,A = LH ctrl        B = LH-intact pt,binB  word | face+house+object,0.05490025874825341,0.6240751849630074,36,12,primary,False,23.0,primary_strict,False,none
+distinctiveness,1,A = LH ctrl        B = LH-intact pt,binC  word+face+house | object,0.20076117055035886,0.10437912417516497,36,12,primary,False,23.0,primary_strict,False,none
+distinctiveness,1,A = LH ctrl        B = LH-intact pt,cont  |LI| z>1.96,0.39970822659840927,0.23535292941411717,36,12,primary,False,23.0,primary_strict,False,none
+distinctiveness,1,A = LH ctrl        B = LH-intact pt,cont  |LI| z>2.33,0.3467099866174838,0.27194561087782443,36,12,primary,False,23.0,primary_strict,False,none
+distinctiveness,1,A = LH ctrl        B = LH-intact pt,rank  word>face>object=house,0.07344080186014335,0.13557288542291543,36,12,primary,False,23.0,primary_strict,False,none
+distinctiveness,1,A = LH ctrl        B = LH-intact pt,sign  LI toward lost side z>2.33,0.13730728028098224,0.5336932613477304,36,12,primary,False,23.0,primary_strict,False,none
+distinctiveness,1,A = LH ctrl        B = LH-intact pt,"sign  LI toward lost side, thr-free",0.12349605677578246,0.48630273945210956,36,12,primary,False,23.0,primary_strict,False,none
+distinctiveness,2,A = RH ctrl        B = RH-intact pt,binA  word+face | house+object,0.058090915867085036,0.5738852229554089,36,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,2,A = RH ctrl        B = RH-intact pt,binB  word | face+house+object,-0.17765051356795802,0.1803639272145571,36,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,2,A = RH ctrl        B = RH-intact pt,binC  word+face+house | object,0.10186802816836771,0.5380923815236952,36,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,2,A = RH ctrl        B = RH-intact pt,cont  |LI| z>1.96,-0.25020881531639194,0.4851029794041192,36,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,2,A = RH ctrl        B = RH-intact pt,cont  |LI| z>2.33,-0.2717160206828144,0.42711457708458306,36,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,2,A = RH ctrl        B = RH-intact pt,rank  word>face>object=house,-0.010244780305632473,0.8340331933613278,36,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,2,A = RH ctrl        B = RH-intact pt,sign  LI toward lost side z>2.33,-0.5004184534756226,0.10177964407118577,36,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,2,A = RH ctrl        B = RH-intact pt,"sign  LI toward lost side, thr-free",-0.4025379669687546,0.10237952409518096,36,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,3,A = LH-intact pt   B = RH-intact pt,binA  word+face | house+object,0.07416086225110052,0.5200959808038392,12,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,3,A = LH-intact pt   B = RH-intact pt,binB  word | face+house+object,-0.022966106982830636,0.8914217156568687,12,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,3,A = LH-intact pt   B = RH-intact pt,binC  word+face+house | object,0.08234709607419988,0.5826834633073386,12,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,3,A = LH-intact pt   B = RH-intact pt,cont  |LI| z>1.96,0.06943332429296567,0.870625874825035,12,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,3,A = LH-intact pt   B = RH-intact pt,cont  |LI| z>2.33,0.04812469945737963,0.9050189962007599,12,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,3,A = LH-intact pt   B = RH-intact pt,rank  word>face>object=house,0.020892602919894143,0.7232553489302139,12,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,3,A = LH-intact pt   B = RH-intact pt,sign  LI toward lost side z>2.33,-0.1534131955438689,0.6664667066586683,12,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,3,A = LH-intact pt   B = RH-intact pt,"sign  LI toward lost side, thr-free",-0.12738020878067857,0.6540691861627674,12,8,primary,False,23.0,primary_strict,False,none
+distinctiveness,4,A = RH ctrl        B = LH-intact pt  [crossed],binA  word+face | house+object,-0.016069946384011158,0.8684263147370526,36,12,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,4,A = RH ctrl        B = LH-intact pt  [crossed],binB  word | face+house+object,-0.15468440658513263,0.17476504699060189,36,12,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,4,A = RH ctrl        B = LH-intact pt  [crossed],binC  word+face+house | object,0.01952093209417194,0.8872225554889022,36,12,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,4,A = RH ctrl        B = LH-intact pt  [crossed],cont  |LI| z>1.96,-0.31964213960935156,0.3235352929414117,36,12,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,4,A = RH ctrl        B = LH-intact pt  [crossed],cont  |LI| z>2.33,-0.31984072014019876,0.29774045190961806,36,12,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,4,A = RH ctrl        B = LH-intact pt  [crossed],rank  word>face>object=house,-0.031137383225526477,0.4923015396920616,36,12,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,4,A = RH ctrl        B = LH-intact pt  [crossed],sign  LI toward lost side z>2.33,0.34700525793174486,0.1801639672065587,36,12,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,4,A = RH ctrl        B = LH-intact pt  [crossed],"sign  LI toward lost side, thr-free",0.2751577581880778,0.1843631273745251,36,12,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,5,A = LH ctrl        B = RH-intact pt  [crossed],binA  word+face | house+object,0.26703313845739607,0.022795440911817635,36,8,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,5,A = LH ctrl        B = RH-intact pt  [crossed],binB  word | face+house+object,0.03193415176542569,0.8142371525694861,36,8,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,5,A = LH ctrl        B = RH-intact pt  [crossed],binC  word+face+house | object,0.283108266624553,0.047390521895620874,36,8,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,5,A = LH ctrl        B = RH-intact pt  [crossed],cont  |LI| z>1.96,0.4691415508913701,0.22055588882223556,36,8,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,5,A = LH ctrl        B = RH-intact pt  [crossed],cont  |LI| z>2.33,0.3948346860748704,0.27334533093381325,36,8,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,5,A = LH ctrl        B = RH-intact pt  [crossed],rank  word>face>object=house,0.09433340478003505,0.09178164367126575,36,8,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,5,A = LH ctrl        B = RH-intact pt  [crossed],sign  LI toward lost side z>2.33,-0.29072047582486227,0.2669466106778644,36,8,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,5,A = LH ctrl        B = RH-intact pt  [crossed],"sign  LI toward lost side, thr-free",-0.2508762655564576,0.22695460907818435,36,8,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,6,A = LH ctrl        B = RH ctrl       [paired],binA  word+face | house+object,0.20894222259031503,0.005198960207958408,36,36,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,6,A = LH ctrl        B = RH ctrl       [paired],binB  word | face+house+object,0.20958466533338235,0.008398320335932814,36,36,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,6,A = LH ctrl        B = RH ctrl       [paired],binC  word+face+house | object,0.18124023845618617,0.06958608278344332,36,36,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,6,A = LH ctrl        B = RH ctrl       [paired],cont  |LI| z>1.96,0.7193503662077606,0.0023995200959808036,36,36,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,6,A = LH ctrl        B = RH ctrl       [paired],cont  |LI| z>2.33,0.6665507067576804,0.0027994401119776045,36,36,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,6,A = LH ctrl        B = RH ctrl       [paired],rank  word>face>object=house,0.10457818508566656,0.0027994401119776045,36,36,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,6,A = LH ctrl        B = RH ctrl       [paired],sign  LI toward lost side z>2.33,-0.20969797765075832,0.20215956808638272,36,36,supplemental,False,23.0,primary_strict,False,none
+distinctiveness,6,A = LH ctrl        B = RH ctrl       [paired],"sign  LI toward lost side, thr-free",-0.15166170141229532,0.2461507698460308,36,36,supplemental,False,23.0,primary_strict,False,none
+geometry,1,A = LH ctrl        B = LH-intact pt,binA  word+face | house+object,0.11278798983969877,0.2625474905018996,36,12,primary,False,23.0,primary_strict,False,none
+geometry,1,A = LH ctrl        B = LH-intact pt,binB  word | face+house+object,-0.008812219607846061,0.9310137972405519,36,12,primary,False,23.0,primary_strict,False,none
+geometry,1,A = LH ctrl        B = LH-intact pt,binC  word+face+house | object,-0.003571117455088646,0.9612077584483103,36,12,primary,False,23.0,primary_strict,False,none
+geometry,1,A = LH ctrl        B = LH-intact pt,cont  |LI| z>1.96,0.15135149612260573,0.6252749450109978,36,12,primary,False,23.0,primary_strict,False,none
+geometry,1,A = LH ctrl        B = LH-intact pt,cont  |LI| z>2.33,0.12921800602753253,0.6586682663467307,36,12,primary,False,23.0,primary_strict,False,none
+geometry,1,A = LH ctrl        B = LH-intact pt,rank  word>face>object=house,0.03612729334525923,0.42551489702059586,36,12,primary,False,23.0,primary_strict,False,none
+geometry,1,A = LH ctrl        B = LH-intact pt,sign  LI toward lost side z>2.33,0.06765000809212843,0.729254149170166,36,12,primary,False,23.0,primary_strict,False,none
+geometry,1,A = LH ctrl        B = LH-intact pt,"sign  LI toward lost side, thr-free",0.05663147602023033,0.714257148570286,36,12,primary,False,23.0,primary_strict,False,none
+geometry,2,A = RH ctrl        B = RH-intact pt,binA  word+face | house+object,-0.31332778717732457,0.007598480303939212,36,8,primary,False,23.0,primary_strict,False,none
+geometry,2,A = RH ctrl        B = RH-intact pt,binB  word | face+house+object,-0.6627912334463957,0.0011997600479904018,36,8,primary,False,23.0,primary_strict,False,none
+geometry,2,A = RH ctrl        B = RH-intact pt,binC  word+face+house | object,-0.09640305809995822,0.20955808838232354,36,8,primary,False,23.0,primary_strict,False,none
+geometry,2,A = RH ctrl        B = RH-intact pt,cont  |LI| z>1.96,-1.7404773813607446,0.0011997600479904018,36,8,primary,False,23.0,primary_strict,False,none
+geometry,2,A = RH ctrl        B = RH-intact pt,cont  |LI| z>2.33,-1.6790654455383005,0.0011997600479904018,36,8,primary,False,23.0,primary_strict,False,none
+geometry,2,A = RH ctrl        B = RH-intact pt,rank  word>face>object=house,-0.21490780130017562,0.0021995600879824036,36,8,primary,False,23.0,primary_strict,False,none
+geometry,2,A = RH ctrl        B = RH-intact pt,sign  LI toward lost side z>2.33,-1.2235721536348052,0.0011997600479904018,36,8,primary,False,23.0,primary_strict,False,none
+geometry,2,A = RH ctrl        B = RH-intact pt,"sign  LI toward lost side, thr-free",-0.9552454442373158,0.0011997600479904018,36,8,primary,False,23.0,primary_strict,False,none
+geometry,3,A = LH-intact pt   B = RH-intact pt,binA  word+face | house+object,-0.09771011899037685,0.3167366526694661,12,8,primary,False,23.0,primary_strict,False,none
+geometry,3,A = LH-intact pt   B = RH-intact pt,binB  word | face+house+object,-0.15903853384582145,0.3039392121575685,12,8,primary,False,23.0,primary_strict,False,none
+geometry,3,A = LH-intact pt   B = RH-intact pt,binC  word+face+house | object,0.08708135214325186,0.5090981803639272,12,8,primary,False,23.0,primary_strict,False,none
+geometry,3,A = LH-intact pt   B = RH-intact pt,cont  |LI| z>1.96,-0.4475997556083674,0.20235952809438112,12,8,primary,False,23.0,primary_strict,False,none
+geometry,3,A = LH-intact pt   B = RH-intact pt,cont  |LI| z>2.33,-0.4369302893082062,0.20375924815036991,12,8,primary,False,23.0,primary_strict,False,none
+geometry,3,A = LH-intact pt   B = RH-intact pt,rank  word>face>object=house,-0.059076461971096395,0.1887622475504899,12,8,primary,False,23.0,primary_strict,False,none
+geometry,3,A = LH-intact pt   B = RH-intact pt,sign  LI toward lost side z>2.33,-0.3762749444757782,0.3167366526694661,12,8,primary,False,23.0,primary_strict,False,none
+geometry,3,A = LH-intact pt   B = RH-intact pt,"sign  LI toward lost side, thr-free",-0.29910013848166817,0.3203359328134373,12,8,primary,False,23.0,primary_strict,False,none
+geometry,4,A = RH ctrl        B = LH-intact pt  [crossed],binA  word+face | house+object,-0.2156176681869482,0.028394321135772844,36,12,supplemental,False,23.0,primary_strict,False,none
+geometry,4,A = RH ctrl        B = LH-intact pt  [crossed],binB  word | face+house+object,-0.5037526996005762,0.0007998400319936012,36,12,supplemental,False,23.0,primary_strict,False,none
+geometry,4,A = RH ctrl        B = LH-intact pt  [crossed],binC  word+face+house | object,-0.18348441024320894,0.01739652069586083,36,12,supplemental,False,23.0,primary_strict,False,none
+geometry,4,A = RH ctrl        B = LH-intact pt  [crossed],cont  |LI| z>1.96,-1.2928776257523764,0.0011997600479904018,36,12,supplemental,False,23.0,primary_strict,False,none
+geometry,4,A = RH ctrl        B = LH-intact pt  [crossed],cont  |LI| z>2.33,-1.242135156230092,0.0011997600479904018,36,12,supplemental,False,23.0,primary_strict,False,none
+geometry,4,A = RH ctrl        B = LH-intact pt  [crossed],rank  word>face>object=house,-0.15583133932907917,0.004199160167966407,36,12,supplemental,False,23.0,primary_strict,False,none
+geometry,4,A = RH ctrl        B = LH-intact pt  [crossed],sign  LI toward lost side z>2.33,0.8472972091590252,0.004599080183963208,36,12,supplemental,False,23.0,primary_strict,False,none
+geometry,4,A = RH ctrl        B = LH-intact pt  [crossed],"sign  LI toward lost side, thr-free",0.6561453057556457,0.004799040191961607,36,12,supplemental,False,23.0,primary_strict,False,none
+geometry,5,A = LH ctrl        B = RH-intact pt  [crossed],binA  word+face | house+object,0.015077870849322467,0.9030193961207759,36,8,supplemental,False,23.0,primary_strict,False,none
+geometry,5,A = LH ctrl        B = RH-intact pt  [crossed],binB  word | face+house+object,-0.16785075345366607,0.16436712657468505,36,8,supplemental,False,23.0,primary_strict,False,none
+geometry,5,A = LH ctrl        B = RH-intact pt  [crossed],binC  word+face+house | object,0.08351023468816443,0.29874025194961007,36,8,supplemental,False,23.0,primary_strict,False,none
+geometry,5,A = LH ctrl        B = RH-intact pt  [crossed],cont  |LI| z>1.96,-0.29624825948576117,0.3997200559888022,36,8,supplemental,False,23.0,primary_strict,False,none
+geometry,5,A = LH ctrl        B = RH-intact pt  [crossed],cont  |LI| z>2.33,-0.30771228328067257,0.35632873425314937,36,8,supplemental,False,23.0,primary_strict,False,none
+geometry,5,A = LH ctrl        B = RH-intact pt  [crossed],rank  word>face>object=house,-0.022949168625837388,0.6562687462507498,36,8,supplemental,False,23.0,primary_strict,False,none
+geometry,5,A = LH ctrl        B = RH-intact pt  [crossed],sign  LI toward lost side z>2.33,-0.4439249525679086,0.0621875624875025,36,8,supplemental,False,23.0,primary_strict,False,none
+geometry,5,A = LH ctrl        B = RH-intact pt  [crossed],"sign  LI toward lost side, thr-free",-0.3557316145018986,0.05838832233553289,36,8,supplemental,False,23.0,primary_strict,False,none
+geometry,6,A = LH ctrl        B = RH ctrl       [paired],binA  word+face | house+object,0.328405658026646,0.0001999600079984003,36,36,supplemental,False,23.0,primary_strict,False,none
+geometry,6,A = LH ctrl        B = RH ctrl       [paired],binB  word | face+house+object,0.4949404799927297,0.0001999600079984003,36,36,supplemental,False,23.0,primary_strict,False,none
+geometry,6,A = LH ctrl        B = RH ctrl       [paired],binC  word+face+house | object,0.17991329278811935,0.0003999200159968006,36,36,supplemental,False,23.0,primary_strict,False,none
+geometry,6,A = LH ctrl        B = RH ctrl       [paired],cont  |LI| z>1.96,1.4442291218749879,0.0001999600079984003,36,36,supplemental,False,23.0,primary_strict,False,none
+geometry,6,A = LH ctrl        B = RH ctrl       [paired],cont  |LI| z>2.33,1.3713531622576258,0.0001999600079984003,36,36,supplemental,False,23.0,primary_strict,False,none
+geometry,6,A = LH ctrl        B = RH ctrl       [paired],rank  word>face>object=house,0.19195863267433838,0.0001999600079984003,36,36,supplemental,False,23.0,primary_strict,False,none
+geometry,6,A = LH ctrl        B = RH ctrl       [paired],sign  LI toward lost side z>2.33,-0.779647201066893,0.0001999600079984003,36,36,supplemental,False,23.0,primary_strict,False,none
+geometry,6,A = LH ctrl        B = RH ctrl       [paired],"sign  LI toward lost side, thr-free",-0.5995138297354166,0.0001999600079984003,36,36,supplemental,False,23.0,primary_strict,False,none

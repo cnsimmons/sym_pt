@@ -1,0 +1,19 @@
+rsa_lo: BASE_DIR /user_data/csimmon2/sym_pt_rerun; ROIs {'object_LOC': (3, False), 'object_LOC_inf': (3, False)}
+Patients: 26, Controls: 40, Total: 66
+Sphere: 7mm @ 1mm anat → 2mm RSA
+ROIs: ['object_LOC', 'object_LOC_inf']
+
+[1/66] control001 (0s)[2/66] OTC004 (0s)[3/66] OTC005 (0s)[4/66] OTC008 (0s)[5/66] OTC010 (0s)[6/66] control016 (0s)[7/66] control018 (0s)[8/66] OTC021 (0s)[9/66] control022 (0s)[10/66] control023 (0s)[11/66] control025 (0s)[12/66] control026 (0s)[13/66] control027 (0s)[14/66] control028 (0s)[15/66] control029 (0s)[16/66] control031 (0s)[17/66] control034 (0s)[18/66] control035 (0s)[19/66] control036 (0s)[20/66] control037 (0s)[21/66] control038 (0s)[22/66] OTC039 (0s)[23/66] control040 (0s)[24/66] control041 (0s)[25/66] control043 (0s)[26/66] OTC044 (0s)[27/66] control052 (0s)[28/66] control054 (0s)[29/66] control057 (0s)[30/66] control058 (0s)[31/66] control059 (0s)[32/66] control062 (0s)[33/66] control064 (0s)[34/66] control065 (0s)[35/66] OTC066 (0s)[36/66] control067 (0s)[37/66] control068 (0s)[38/66] OTC069 (0s)[39/66] control071 (0s)[40/66] OTC074 (0s)[41/66] OTC075 (0s)[42/66] OTC076 (0s)[43/66] OTC077 (0s)[44/66] OTC078 (0s)[45/66] OTC079 (0s)[46/66] OTC082 (0s)[47/66] control083 (0s)[48/66] control084 (0s)[49/66] control085 (0s)[50/66] control087 (0s)[51/66] control088 (0s)[52/66] OTC089 (0s)[53/66] OTC090 (0s)[54/66] OTC091 (0s)[55/66] OTC092 (0s)[56/66] control093 (0s)[57/66] control094 (0s)[58/66] control095 (0s)[59/66] control096 (0s)[60/66] control097 (0s)[61/66] OTC098 (0s)[62/66] OTC099 (0s)[63/66] OTC101 (0s)[64/66] OTC108 (0s)[65/66] OTC109 (0s)[66/66] OTC137 (0s)
+Saved: /user_data/csimmon2/git_repos/sym_pt/sandbox/lo_inf_lx_12-8_2026-12-29/extract/rsa_lo/rsa_lo.csv (12 rows, 1 subjects)
+
+ROI × hemi coverage (subjects):
+hemi            l
+category         
+object_LOC      1
+object_LOC_inf  1
+
+Sphere voxel counts (2mm, expect ~175):
+                 mean  std
+category                  
+object_LOC      158.0  NaN
+object_LOC_inf  158.0  NaN

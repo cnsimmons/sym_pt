@@ -1,0 +1,7 @@
+
+current: 44 control rows; 5 change significance, 0 change direction (paired -> independent)
+  peak_selectivity  ctrl_LvsR                    control_asymmetry  object_LOC          .018 -> .270    d +0.46 -> +0.35
+  peak_selectivity  ctrl_LvsR                    group_main_effect  MEAN_OVER_ROIS      .016 -> .424    d +0.41 -> +0.19
+  selective_voxels  ctrl_LvsR                    control_asymmetry  house_PPA_strict    .011 -> .079    d -0.43 -> -0.45
+  selective_voxels  ctrl_LvsR                    control_asymmetry  object_LOC          .003 -> .113    d +0.55 -> +0.38
+  selective_voxels  ctrl_LvsR                    group_main_effect  MEAN_OVER_ROIS      .009 -> .195    d +0.47 -> +0.31

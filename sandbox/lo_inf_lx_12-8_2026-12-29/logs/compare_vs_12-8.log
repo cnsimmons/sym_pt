@@ -1,0 +1,7 @@
+205 rows compared (peak_distance, peak_selectivity, selective_voxels, distinctiveness, geometry); 0 in only one file; 2 changed significance, 3 changed direction
+  geometry          object_LOC_RH-intact_pt_vs_ctrl    patient_vs_control  object-word         .017 -> .064    d -1.24 -> -1.06   significance
+  geometry          object_LOC_pt_LH_vs_RH             patient_subgroup    face-word           .925 -> .957    d -0.05 -> +0.06   direction
+  geometry          object_LOC_pt_LH_vs_RH             patient_subgroup    house-word          .925 -> .957    d -0.23 -> +0.02   direction
+  geometry          word_VWFA_RH-intact_pt_vs_ctrl     patient_vs_control  face-word          1.000 -> .999    d +0.00 -> -0.00   direction
+  peak_selectivity  LH-intact_pt_vs_ctrl               omnibus             ALL                 .132 -> .045    d n/a -> n/a   significance
+saved /user_data/csimmon2/git_repos/sym_pt/sandbox/lo_inf_lx_12-8_2026-12-29/stats/changes_catall_vs_talk_11-8.csv

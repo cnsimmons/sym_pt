@@ -1,0 +1,6 @@
+measure,model,comparison,hemi,level,v_paired,v_indep,cohens_d_paired,cohens_d_indep
+peak_selectivity,ctrl_LvsR,control_asymmetry,lr,object_LOC,0.0183981601839816,0.2698396826983968,0.4580391676158957,0.3490102807607927
+peak_selectivity,ctrl_LvsR,group_main_effect,lr,MEAN_OVER_ROIS,0.0158984101589841,0.4242575742425757,0.4130906895342233,0.1898172520562678
+selective_voxels,ctrl_LvsR,control_asymmetry,lr,house_PPA_strict,0.0105989401059894,0.078658800786588,-0.4345819442620746,-0.4454736137004801
+selective_voxels,ctrl_LvsR,control_asymmetry,lr,object_LOC,0.0034663200346632,0.1133886611338866,0.5548736237225661,0.3777862708862582
+selective_voxels,ctrl_LvsR,group_main_effect,lr,MEAN_OVER_ROIS,0.0087991200879912,0.1946805319468053,0.4676461140446023,0.3099762639103018

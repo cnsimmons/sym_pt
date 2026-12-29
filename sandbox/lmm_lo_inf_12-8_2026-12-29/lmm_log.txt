@@ -1,0 +1,127 @@
+ROIs: ['object_LOC', 'house_PPA_strict', 'face_FFA', 'word_VWFA']
+age cap: 23   random intercept by subject, REML
+interaction = joint Wald chi2 on C(factor):C(grp)
+all measures oriented so HIGHER = MORE selective / MORE distinct
+
+  [peak_z] age > 23 excluded — controls ['sub-095', 'sub-096'], patients ['sub-091']
+==============================================================================
+MEASURE: peak_z
+  factor = roi
+
+  1. A = LH ctrl        B = LH-intact pt
+     chi2(3) = 8.061   p = 0.0448   nA=36 nB=12
+     age    beta = +0.1383  p = 0.0339
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  2. A = RH ctrl        B = RH-intact pt
+     chi2(3) = 6.889   p = 0.0755   nA=36 nB=8
+     age    beta = +0.2301  p = 0.0001
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  3. A = LH-intact pt   B = RH-intact pt
+     (patient-group x category; no control reference)
+     chi2(3) = 0.805   p = 0.8483   nA=12 nB=8
+     age    beta = +0.0691  p = 0.6058
+     surg   beta = +1.2114  p = 0.1474   (OTC vs Hemi)
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  4. A = RH ctrl        B = LH-intact pt  [crossed]   [SUPPLEMENTAL]
+     (crossed hemispheres; confounded with normal asymmetry — read against comparison 6)
+     chi2(3) = 13.911   p = 0.0030   nA=36 nB=12
+     age    beta = +0.1871  p = 0.0022
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  5. A = LH ctrl        B = RH-intact pt  [crossed]   [SUPPLEMENTAL]
+     (crossed hemispheres; confounded with normal asymmetry — read against comparison 6)
+     chi2(3) = 3.008   p = 0.3904   nA=36 nB=8
+     age    beta = +0.1762  p = 0.0065
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  6. A = LH ctrl        B = RH ctrl       [paired]   [SUPPLEMENTAL]
+     (within subject; random intercept pairs the two hemispheres)
+     chi2(3) = 22.185   p = 0.0001   nA=36 nB=36
+     age    beta = +0.1960  p = 0.0019
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+  [distinctiveness] age > 23 excluded — controls ['sub-095', 'sub-096'], patients ['sub-091']
+==============================================================================
+MEASURE: distinctiveness
+  factor = roi
+
+  1. A = LH ctrl        B = LH-intact pt
+     chi2(3) = 5.000   p = 0.1718   nA=36 nB=12
+     age    beta = -0.0035  p = 0.6695
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  2. A = RH ctrl        B = RH-intact pt
+     chi2(3) = 3.884   p = 0.2742   nA=36 nB=8
+     age    beta = -0.0032  p = 0.6871
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  3. A = LH-intact pt   B = RH-intact pt
+     (patient-group x category; no control reference)
+     chi2(3) = 0.723   p = 0.8677   nA=12 nB=8
+     age    beta = -0.0172  p = 0.3606
+     surg   beta = -0.1308  p = 0.2652   (OTC vs Hemi)
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  4. A = RH ctrl        B = LH-intact pt  [crossed]   [SUPPLEMENTAL]
+     (crossed hemispheres; confounded with normal asymmetry — read against comparison 6)
+     chi2(3) = 2.076   p = 0.5567   nA=36 nB=12
+     age    beta = -0.0038  p = 0.6435
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  5. A = LH ctrl        B = RH-intact pt  [crossed]   [SUPPLEMENTAL]
+     (crossed hemispheres; confounded with normal asymmetry — read against comparison 6)
+     chi2(3) = 8.589   p = 0.0353   nA=36 nB=8
+     age    beta = -0.0030  p = 0.7168
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  6. A = LH ctrl        B = RH ctrl       [paired]   [SUPPLEMENTAL]
+     (within subject; random intercept pairs the two hemispheres)
+     chi2(3) = 9.268   p = 0.0259   nA=36 nB=36   ** DID NOT CONVERGE **
+     age    beta = -0.0009  p = 0.8900
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; Gradient optimization failed, 
+  [geometry] age > 23 excluded — controls ['sub-095', 'sub-096'], patients ['sub-091']
+==============================================================================
+MEASURE: geometry
+  factor = pair   (roi dummies included)
+
+  1. A = LH ctrl        B = LH-intact pt
+     chi2(5) = 5.217   p = 0.3900   nA=36 nB=12
+     age    beta = -0.0045  p = 0.5437
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  2. A = RH ctrl        B = RH-intact pt
+     chi2(5) = 36.966   p = 0.0000   nA=36 nB=8
+     age    beta = -0.0087  p = 0.2857
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  3. A = LH-intact pt   B = RH-intact pt
+     (patient-group x category; no control reference)
+     chi2(5) = 6.247   p = 0.2829   nA=12 nB=8
+     age    beta = -0.0157  p = 0.3967
+     surg   beta = -0.1376  p = 0.2351   (OTC vs Hemi)
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  4. A = RH ctrl        B = LH-intact pt  [crossed]   [SUPPLEMENTAL]
+     (crossed hemispheres; confounded with normal asymmetry — read against comparison 6)
+     chi2(5) = 25.927   p = 0.0001   nA=36 nB=12
+     age    beta = -0.0069  p = 0.3852
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  5. A = LH ctrl        B = RH-intact pt  [crossed]   [SUPPLEMENTAL]
+     (crossed hemispheres; confounded with normal asymmetry — read against comparison 6)
+     chi2(5) = 6.733   p = 0.2413   nA=36 nB=8
+     age    beta = -0.0061  p = 0.4240
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; is_categorical_dtype is deprec
+
+  6. A = LH ctrl        B = RH ctrl       [paired]   [SUPPLEMENTAL]
+     (within subject; random intercept pairs the two hemispheres)
+     chi2(5) = 52.275   p = 0.0000   nA=36 nB=36   ** DID NOT CONVERGE **
+     age    beta = -0.0047  p = 0.4438
+     warn: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future; Gradient optimization failed, 
+
+==============================================================================
+TFCE: no subject x category value exists, so it cannot take this form. Report the existing cluster table instead.
+
+wrote /user_data/csimmon2/git_repos/sym_pt/sandbox/lmm_lo_inf_12-8_2026-12-29/lmm_12-8_lo_inf.csv

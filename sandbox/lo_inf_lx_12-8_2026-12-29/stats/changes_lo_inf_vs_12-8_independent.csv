@@ -1,0 +1,6 @@
+measure,model,comparison,hemi,level,v_old,v_new,cohens_d_old,cohens_d_new,changed
+geometry,object_LOC_RH-intact_pt_vs_ctrl,patient_vs_control,nan,object-word,0.0173982601739826,0.0635936406359364,-1.2438904873778251,-1.0596861376887354,significance
+geometry,object_LOC_pt_LH_vs_RH,patient_subgroup,nan,face-word,0.9252074792520748,0.9567043295670432,-0.0490480870411712,0.0617103366367691,direction
+geometry,object_LOC_pt_LH_vs_RH,patient_subgroup,nan,house-word,0.9252074792520748,0.9567043295670432,-0.2313279543229553,0.024653041041973,direction
+geometry,word_VWFA_RH-intact_pt_vs_ctrl,patient_vs_control,nan,face-word,0.9995000499950004,0.9994000599940006,0.0003424963004621,-0.000136316336958,direction
+peak_selectivity,LH-intact_pt_vs_ctrl,omnibus,l,ALL,0.1320870782266362,0.0447754622286593,,,significance
