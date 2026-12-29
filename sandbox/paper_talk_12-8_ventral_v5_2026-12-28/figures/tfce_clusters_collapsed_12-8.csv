@@ -1,0 +1,6 @@
+category,hemi,direction,vox,mm3,n_sub,peak_t,peak_x_mni,peak_y_mni,peak_z_mni,max_corrp,p_fwe,q_fdr,ho_label,peak_mni
+house,l,ctrl>pt,14,112,3,3.03,-36.0,-78.0,26.0,0.9618,0.0382,0.0611,"Lateral Occipital Cortex, superior division","[-36, -78, 26]"
+house,r,ctrl>pt,441,3528,11,3.53,32.0,-80.0,26.0,0.998,0.002,0.008,"Lateral Occipital Cortex, superior division","[32, -80, 26]"
+object,l,ctrl>pt,389,3112,5,3.97,-28.0,-42.0,-20.0,0.9913,0.0087,0.0232,"Temporal Fusiform Cortex, posterior division","[-28, -42, -20]"
+object,r,ctrl>pt,24,192,3,3.57,32.0,-42.0,-12.0,0.9789,0.0211,0.0422,Temporal Occipital Fusiform Cortex,"[32, -42, -12]"
+word,r,pt>ctrl,507,4056,12,8.53,50.0,-66.0,-12.0,0.9996,0.0004,0.0032,"Lateral Occipital Cortex, inferior division","[50, -66, -12]"

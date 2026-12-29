@@ -1,0 +1,198 @@
+measure,comparison,model,test,level,d,value,kind,significant
+peak_selectivity,"controls, left vs right",ctrl_LvsR,control_asymmetry,face_FFA,-0.2437142231118399,0.3003699630036996,q,False
+peak_selectivity,"controls, left vs right",ctrl_LvsR,control_asymmetry,house_PPA_strict,-0.304433948513759,0.2675732426757324,q,False
+peak_selectivity,"controls, left vs right",ctrl_LvsR,control_asymmetry,object_LOC,0.3298504555100666,0.2675732426757324,q,False
+peak_selectivity,"controls, left vs right",ctrl_LvsR,control_asymmetry,word_VWFA,0.9339677299859912,0.0007999200079992,q,True
+peak_selectivity,"controls, left vs right",ctrl_LvsR,group_main_effect,MEAN_OVER_ROIS,0.182636490699563,0.4422557744225577,p,False
+peak_selectivity,"controls, left vs right",ctrl_LvsR,omnibus,ALL,,0.0001894376560196,omnibus p,True
+peak_selectivity,LH-intact vs left controls,LH-intact_pt_vs_ctrl,patient_vs_control,face_FFA,-0.3196495046584137,0.3492650734926507,q,False
+peak_selectivity,LH-intact vs left controls,LH-intact_pt_vs_ctrl,patient_vs_control,house_PPA_strict,-0.5486156689409791,0.2055794420557944,q,False
+peak_selectivity,LH-intact vs left controls,LH-intact_pt_vs_ctrl,patient_vs_control,object_LOC,-0.9688916003614894,0.0231976802319768,q,True
+peak_selectivity,LH-intact vs left controls,LH-intact_pt_vs_ctrl,patient_vs_control,word_VWFA,-0.3592927852409976,0.3492650734926507,q,False
+peak_selectivity,LH-intact vs left controls,LH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_ROIS,-0.7548610005472299,0.0291970802919708,p,True
+peak_selectivity,LH-intact vs left controls,LH-intact_pt_vs_ctrl,omnibus,ALL,,0.1320870782266362,omnibus p,False
+peak_selectivity,RH-intact vs right controls,RH-intact_pt_vs_ctrl,patient_vs_control,face_FFA,-0.3127436507769008,0.4255574442555744,q,False
+peak_selectivity,RH-intact vs right controls,RH-intact_pt_vs_ctrl,patient_vs_control,house_PPA_strict,-0.5793788020835768,0.2903709629037096,q,False
+peak_selectivity,RH-intact vs right controls,RH-intact_pt_vs_ctrl,patient_vs_control,object_LOC,-0.3742582771136238,0.4255574442555744,q,False
+peak_selectivity,RH-intact vs right controls,RH-intact_pt_vs_ctrl,patient_vs_control,word_VWFA,0.8016759277980046,0.181981801819818,q,False
+peak_selectivity,RH-intact vs right controls,RH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_ROIS,-0.2990573244671754,0.4516548345165483,p,False
+peak_selectivity,RH-intact vs right controls,RH-intact_pt_vs_ctrl,omnibus,ALL,,0.0739422756786878,omnibus p,False
+peak_selectivity,LH-intact vs RH-intact,pt_LH_vs_RH,patient_subgroup,face_FFA,-0.3162927933827575,0.7918208179182081,q,False
+peak_selectivity,LH-intact vs RH-intact,pt_LH_vs_RH,patient_subgroup,house_PPA_strict,-0.1519277411375897,0.7918208179182081,q,False
+peak_selectivity,LH-intact vs RH-intact,pt_LH_vs_RH,patient_subgroup,object_LOC,-0.2736191495688664,0.7918208179182081,q,False
+peak_selectivity,LH-intact vs RH-intact,pt_LH_vs_RH,patient_subgroup,word_VWFA,-0.1187702936813876,0.7918208179182081,q,False
+peak_selectivity,LH-intact vs RH-intact,pt_LH_vs_RH,group_main_effect,MEAN_OVER_ROIS,-0.2899325718474653,0.532046795320468,p,False
+selective_voxels,"controls, left vs right",ctrl_LvsR,control_asymmetry,face_FFA,-0.5989550589716365,0.0225977402259774,q,True
+selective_voxels,"controls, left vs right",ctrl_LvsR,control_asymmetry,house_PPA_strict,-0.4470865451649339,0.0778588807785888,q,False
+selective_voxels,"controls, left vs right",ctrl_LvsR,control_asymmetry,object_LOC,0.3067699783831336,0.1943805619438056,q,False
+selective_voxels,"controls, left vs right",ctrl_LvsR,control_asymmetry,word_VWFA,1.2641815974227315,0.0003999600039996,q,True
+selective_voxels,"controls, left vs right",ctrl_LvsR,group_main_effect,MEAN_OVER_ROIS,0.2936839477772113,0.2187781221877812,p,False
+selective_voxels,"controls, left vs right",ctrl_LvsR,omnibus,ALL,,0.0003837356286599,omnibus p,True
+selective_voxels,LH-intact vs left controls,LH-intact_pt_vs_ctrl,patient_vs_control,face_FFA,-0.0032487361427997,0.9903009699030098,q,False
+selective_voxels,LH-intact vs left controls,LH-intact_pt_vs_ctrl,patient_vs_control,house_PPA_strict,-0.6205187475959548,0.0847915208479152,q,False
+selective_voxels,LH-intact vs left controls,LH-intact_pt_vs_ctrl,patient_vs_control,object_LOC,-1.301084321880248,0.0011998800119988,q,True
+selective_voxels,LH-intact vs left controls,LH-intact_pt_vs_ctrl,patient_vs_control,word_VWFA,-0.6744250135291838,0.0847915208479152,q,False
+selective_voxels,LH-intact vs left controls,LH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_ROIS,-1.1949832193490493,0.0007999200079992,p,True
+selective_voxels,LH-intact vs left controls,LH-intact_pt_vs_ctrl,omnibus,ALL,,7.493950638683337e-08,omnibus p,True
+selective_voxels,RH-intact vs right controls,RH-intact_pt_vs_ctrl,patient_vs_control,face_FFA,-0.01034892682364,0.9767023297670232,q,False
+selective_voxels,RH-intact vs right controls,RH-intact_pt_vs_ctrl,patient_vs_control,house_PPA_strict,-1.306307328037725,0.0027997200279972,q,True
+selective_voxels,RH-intact vs right controls,RH-intact_pt_vs_ctrl,patient_vs_control,object_LOC,-0.8662429434936335,0.0421291204212912,q,True
+selective_voxels,RH-intact vs right controls,RH-intact_pt_vs_ctrl,patient_vs_control,word_VWFA,1.4179871059522446,0.0027997200279972,q,True
+selective_voxels,RH-intact vs right controls,RH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_ROIS,-0.6324820639442895,0.1116888311168883,p,False
+selective_voxels,RH-intact vs right controls,RH-intact_pt_vs_ctrl,omnibus,ALL,,0.0004456708602307,omnibus p,True
+selective_voxels,LH-intact vs RH-intact,pt_LH_vs_RH,patient_subgroup,face_FFA,-0.6276773047441233,0.4563543645635436,q,False
+selective_voxels,LH-intact vs RH-intact,pt_LH_vs_RH,patient_subgroup,house_PPA_strict,0.3056434599184371,0.6847315268473153,q,False
+selective_voxels,LH-intact vs RH-intact,pt_LH_vs_RH,patient_subgroup,object_LOC,-0.006789687346649,0.9883011698830118,q,False
+selective_voxels,LH-intact vs RH-intact,pt_LH_vs_RH,patient_subgroup,word_VWFA,-0.5666624767703762,0.4563543645635436,q,False
+selective_voxels,LH-intact vs RH-intact,pt_LH_vs_RH,group_main_effect,MEAN_OVER_ROIS,-0.2273454553348909,0.6252374762523748,p,False
+distinctiveness,"controls, left vs right",ctrl_LvsR,control_asymmetry,face_FFA,0.3794525278337636,0.217978202179782,q,False
+distinctiveness,"controls, left vs right",ctrl_LvsR,control_asymmetry,house_PPA_strict,-0.0411931712199544,0.8605139486051395,q,False
+distinctiveness,"controls, left vs right",ctrl_LvsR,control_asymmetry,object_LOC,-0.2229322208743014,0.4570209645702096,q,False
+distinctiveness,"controls, left vs right",ctrl_LvsR,control_asymmetry,word_VWFA,0.6217253962934395,0.0343965603439656,q,True
+distinctiveness,"controls, left vs right",ctrl_LvsR,group_main_effect,MEAN_OVER_ROIS,0.3033180319125532,0.1998800119988001,p,False
+distinctiveness,"controls, left vs right",ctrl_LvsR,omnibus,ALL,,0.020465298010886,omnibus p,True
+distinctiveness,LH-intact vs left controls,LH-intact_pt_vs_ctrl,patient_vs_control,face_FFA,-0.4088305715794699,0.6091390860913909,q,False
+distinctiveness,LH-intact vs left controls,LH-intact_pt_vs_ctrl,patient_vs_control,house_PPA_strict,0.2504940543405352,0.6091390860913909,q,False
+distinctiveness,LH-intact vs left controls,LH-intact_pt_vs_ctrl,patient_vs_control,object_LOC,0.2513513768920766,0.6091390860913909,q,False
+distinctiveness,LH-intact vs left controls,LH-intact_pt_vs_ctrl,patient_vs_control,word_VWFA,0.0054594266595815,0.9847015298470152,q,False
+distinctiveness,LH-intact vs left controls,LH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_ROIS,0.0975618927999413,0.7649235076492351,p,False
+distinctiveness,LH-intact vs left controls,LH-intact_pt_vs_ctrl,omnibus,ALL,,0.4809791709903313,omnibus p,False
+distinctiveness,RH-intact vs right controls,RH-intact_pt_vs_ctrl,patient_vs_control,face_FFA,-0.2636190985289581,0.4982501749825017,q,False
+distinctiveness,RH-intact vs right controls,RH-intact_pt_vs_ctrl,patient_vs_control,house_PPA_strict,0.334429318251739,0.4982501749825017,q,False
+distinctiveness,RH-intact vs right controls,RH-intact_pt_vs_ctrl,patient_vs_control,object_LOC,0.4173421613653024,0.4982501749825017,q,False
+distinctiveness,RH-intact vs right controls,RH-intact_pt_vs_ctrl,patient_vs_control,word_VWFA,0.7010201476410985,0.3235676432356764,q,False
+distinctiveness,RH-intact vs right controls,RH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_ROIS,0.5402106701340821,0.1753824617538246,p,False
+distinctiveness,RH-intact vs right controls,RH-intact_pt_vs_ctrl,omnibus,ALL,,0.28840396642412,omnibus p,False
+distinctiveness,LH-intact vs RH-intact,pt_LH_vs_RH,patient_subgroup,face_FFA,0.351198913961212,0.9142085791420858,q,False
+distinctiveness,LH-intact vs RH-intact,pt_LH_vs_RH,patient_subgroup,house_PPA_strict,-0.0514246015968339,0.9142085791420858,q,False
+distinctiveness,LH-intact vs RH-intact,pt_LH_vs_RH,patient_subgroup,object_LOC,-0.3040160443672823,0.9142085791420858,q,False
+distinctiveness,LH-intact vs RH-intact,pt_LH_vs_RH,patient_subgroup,word_VWFA,-0.0683539912291224,0.9142085791420858,q,False
+distinctiveness,LH-intact vs RH-intact,pt_LH_vs_RH,group_main_effect,MEAN_OVER_ROIS,-0.1179995240561641,0.7988201179882012,p,False
+geometry,"controls, left vs right",face_FFA_ctrl_LvsR,omnibus,ALL,,2.3503214951595017e-06,omnibus p,True
+geometry,"controls, left vs right",face_FFA_ctrl_LvsR,group_main_effect,MEAN_OVER_PAIRS,0.2388407687434776,0.3098690130986901,p,False
+geometry,"controls, left vs right",face_FFA_ctrl_LvsR,control_asymmetry,face-house,-0.0031335309209015,0.9884011598840116,q,False
+geometry,"controls, left vs right",face_FFA_ctrl_LvsR,control_asymmetry,face-object,0.0166839920747484,0.9884011598840116,q,False
+geometry,"controls, left vs right",face_FFA_ctrl_LvsR,control_asymmetry,face-word,0.9408502477951808,0.0005999400059994,q,True
+geometry,"controls, left vs right",face_FFA_ctrl_LvsR,control_asymmetry,house-object,-0.404068634917963,0.1797820217978202,q,False
+geometry,"controls, left vs right",face_FFA_ctrl_LvsR,control_asymmetry,house-word,0.2093310098172138,0.5645435456454355,q,False
+geometry,"controls, left vs right",face_FFA_ctrl_LvsR,control_asymmetry,object-word,0.4768918636199518,0.1355864413558644,q,False
+geometry,"controls, left vs right",house_PPA_strict_ctrl_LvsR,omnibus,ALL,,0.0098303666791151,omnibus p,True
+geometry,"controls, left vs right",house_PPA_strict_ctrl_LvsR,group_main_effect,MEAN_OVER_PAIRS,0.2683368262091963,0.2580741925807419,p,False
+geometry,"controls, left vs right",house_PPA_strict_ctrl_LvsR,control_asymmetry,face-house,-0.2142412725176276,0.4434756524347564,q,False
+geometry,"controls, left vs right",house_PPA_strict_ctrl_LvsR,control_asymmetry,face-object,-0.0178861373048138,0.9417058294170584,q,False
+geometry,"controls, left vs right",house_PPA_strict_ctrl_LvsR,control_asymmetry,face-word,0.4272924410132019,0.2198780121987801,q,False
+geometry,"controls, left vs right",house_PPA_strict_ctrl_LvsR,control_asymmetry,house-object,-0.219823141674068,0.4434756524347564,q,False
+geometry,"controls, left vs right",house_PPA_strict_ctrl_LvsR,control_asymmetry,house-word,0.3670743744807395,0.2407759224077592,q,False
+geometry,"controls, left vs right",house_PPA_strict_ctrl_LvsR,control_asymmetry,object-word,0.6817896086440927,0.0341965803419658,q,True
+geometry,"controls, left vs right",object_LOC_ctrl_LvsR,omnibus,ALL,,1.7052669734830107e-05,omnibus p,True
+geometry,"controls, left vs right",object_LOC_ctrl_LvsR,group_main_effect,MEAN_OVER_PAIRS,-0.1469902242992547,0.5378462153784621,p,False
+geometry,"controls, left vs right",object_LOC_ctrl_LvsR,control_asymmetry,face-house,-0.1733881476097244,0.6908909109089091,q,False
+geometry,"controls, left vs right",object_LOC_ctrl_LvsR,control_asymmetry,face-object,-0.5418743935494262,0.0800919908009199,q,False
+geometry,"controls, left vs right",object_LOC_ctrl_LvsR,control_asymmetry,face-word,0.0035993753258055,0.9885011498850116,q,False
+geometry,"controls, left vs right",object_LOC_ctrl_LvsR,control_asymmetry,house-object,-0.5323879508701655,0.0800919908009199,q,False
+geometry,"controls, left vs right",object_LOC_ctrl_LvsR,control_asymmetry,house-word,0.1297556446805926,0.6908909109089091,q,False
+geometry,"controls, left vs right",object_LOC_ctrl_LvsR,control_asymmetry,object-word,0.3515933085970585,0.2917708229177082,q,False
+geometry,"controls, left vs right",word_VWFA_ctrl_LvsR,omnibus,ALL,,4.681959101433457e-07,omnibus p,True
+geometry,"controls, left vs right",word_VWFA_ctrl_LvsR,group_main_effect,MEAN_OVER_PAIRS,0.2004899730288183,0.3918608139186081,p,False
+geometry,"controls, left vs right",word_VWFA_ctrl_LvsR,control_asymmetry,face-house,0.0729876300695521,0.7578242175782423,q,False
+geometry,"controls, left vs right",word_VWFA_ctrl_LvsR,control_asymmetry,face-object,-0.2186612916087879,0.4290770922907709,q,False
+geometry,"controls, left vs right",word_VWFA_ctrl_LvsR,control_asymmetry,face-word,0.546031222718122,0.0710928907109289,q,False
+geometry,"controls, left vs right",word_VWFA_ctrl_LvsR,control_asymmetry,house-object,-0.3897905974518146,0.2105789421057894,q,False
+geometry,"controls, left vs right",word_VWFA_ctrl_LvsR,control_asymmetry,house-word,0.3251549710878005,0.253024697530247,q,False
+geometry,"controls, left vs right",word_VWFA_ctrl_LvsR,control_asymmetry,object-word,0.7862965748050366,0.0095990400959904,q,True
+geometry,LH-intact vs left controls,face_FFA_LH-intact_pt_vs_ctrl,omnibus,ALL,,0.169208267414381,omnibus p,False
+geometry,LH-intact vs left controls,face_FFA_LH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_PAIRS,0.2403773758889983,0.4825517448255174,p,False
+geometry,LH-intact vs left controls,face_FFA_LH-intact_pt_vs_ctrl,patient_vs_control,face-house,0.2079700236668365,0.6364163583641635,q,False
+geometry,LH-intact vs left controls,face_FFA_LH-intact_pt_vs_ctrl,patient_vs_control,face-object,0.4541527127564356,0.5043495650434956,q,False
+geometry,LH-intact vs left controls,face_FFA_LH-intact_pt_vs_ctrl,patient_vs_control,face-word,0.4672171474642301,0.5043495650434956,q,False
+geometry,LH-intact vs left controls,face_FFA_LH-intact_pt_vs_ctrl,patient_vs_control,house-object,0.2452919349454761,0.6364163583641635,q,False
+geometry,LH-intact vs left controls,face_FFA_LH-intact_pt_vs_ctrl,patient_vs_control,house-word,-0.3856946434575055,0.5043495650434956,q,False
+geometry,LH-intact vs left controls,face_FFA_LH-intact_pt_vs_ctrl,patient_vs_control,object-word,0.1252112260595733,0.7068293170682932,q,False
+geometry,LH-intact vs left controls,house_PPA_strict_LH-intact_pt_vs_ctrl,omnibus,ALL,,0.5375991248377212,omnibus p,False
+geometry,LH-intact vs left controls,house_PPA_strict_LH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_PAIRS,-0.1289136042675817,0.7031296870312969,p,False
+geometry,LH-intact vs left controls,house_PPA_strict_LH-intact_pt_vs_ctrl,patient_vs_control,face-house,-0.2859364313667932,0.7443755624437556,q,False
+geometry,LH-intact vs left controls,house_PPA_strict_LH-intact_pt_vs_ctrl,patient_vs_control,face-object,0.4238265843016977,0.7443755624437556,q,False
+geometry,LH-intact vs left controls,house_PPA_strict_LH-intact_pt_vs_ctrl,patient_vs_control,face-word,0.0100171702848917,0.9757024297570244,q,False
+geometry,LH-intact vs left controls,house_PPA_strict_LH-intact_pt_vs_ctrl,patient_vs_control,house-object,-0.2712239831316928,0.7443755624437556,q,False
+geometry,LH-intact vs left controls,house_PPA_strict_LH-intact_pt_vs_ctrl,patient_vs_control,house-word,-0.2295342304189583,0.7443755624437556,q,False
+geometry,LH-intact vs left controls,house_PPA_strict_LH-intact_pt_vs_ctrl,patient_vs_control,object-word,0.0986985276731226,0.922947705229477,q,False
+geometry,LH-intact vs left controls,object_LOC_LH-intact_pt_vs_ctrl,omnibus,ALL,,0.3205632078614195,omnibus p,False
+geometry,LH-intact vs left controls,object_LOC_LH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_PAIRS,-0.1297038592416965,0.6988301169883012,p,False
+geometry,LH-intact vs left controls,object_LOC_LH-intact_pt_vs_ctrl,patient_vs_control,face-house,0.2932217287577428,0.6665333466653335,q,False
+geometry,LH-intact vs left controls,object_LOC_LH-intact_pt_vs_ctrl,patient_vs_control,face-object,-0.2076940136807623,0.6665333466653335,q,False
+geometry,LH-intact vs left controls,object_LOC_LH-intact_pt_vs_ctrl,patient_vs_control,face-word,-0.2166134474481839,0.6665333466653335,q,False
+geometry,LH-intact vs left controls,object_LOC_LH-intact_pt_vs_ctrl,patient_vs_control,house-object,-0.237979252970091,0.6665333466653335,q,False
+geometry,LH-intact vs left controls,object_LOC_LH-intact_pt_vs_ctrl,patient_vs_control,house-word,-0.0825001589942566,0.8018198180181981,q,False
+geometry,LH-intact vs left controls,object_LOC_LH-intact_pt_vs_ctrl,patient_vs_control,object-word,-0.2006101900424782,0.6665333466653335,q,False
+geometry,LH-intact vs left controls,word_VWFA_LH-intact_pt_vs_ctrl,omnibus,ALL,,0.0664734466909016,omnibus p,False
+geometry,LH-intact vs left controls,word_VWFA_LH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_PAIRS,-0.1886134708430356,0.5761423857614238,p,False
+geometry,LH-intact vs left controls,word_VWFA_LH-intact_pt_vs_ctrl,patient_vs_control,face-house,-0.1948392931428728,0.6398360163983602,q,False
+geometry,LH-intact vs left controls,word_VWFA_LH-intact_pt_vs_ctrl,patient_vs_control,face-object,-0.3521243859855385,0.6398360163983602,q,False
+geometry,LH-intact vs left controls,word_VWFA_LH-intact_pt_vs_ctrl,patient_vs_control,face-word,0.1552977174886772,0.6398360163983602,q,False
+geometry,LH-intact vs left controls,word_VWFA_LH-intact_pt_vs_ctrl,patient_vs_control,house-object,-0.3307546877472049,0.6398360163983602,q,False
+geometry,LH-intact vs left controls,word_VWFA_LH-intact_pt_vs_ctrl,patient_vs_control,house-word,-0.4481420226818876,0.6398360163983602,q,False
+geometry,LH-intact vs left controls,word_VWFA_LH-intact_pt_vs_ctrl,patient_vs_control,object-word,0.2621210429708821,0.6398360163983602,q,False
+geometry,RH-intact vs right controls,face_FFA_RH-intact_pt_vs_ctrl,omnibus,ALL,,3.604373513210938e-05,omnibus p,True
+geometry,RH-intact vs right controls,face_FFA_RH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_PAIRS,0.3684933752142058,0.353964603539646,p,False
+geometry,RH-intact vs right controls,face_FFA_RH-intact_pt_vs_ctrl,patient_vs_control,face-house,0.684672527182666,0.190980901909809,q,False
+geometry,RH-intact vs right controls,face_FFA_RH-intact_pt_vs_ctrl,patient_vs_control,face-object,0.4819020677214843,0.3355164483551645,q,False
+geometry,RH-intact vs right controls,face_FFA_RH-intact_pt_vs_ctrl,patient_vs_control,face-word,-0.6675816908652308,0.190980901909809,q,False
+geometry,RH-intact vs right controls,face_FFA_RH-intact_pt_vs_ctrl,patient_vs_control,house-object,1.161955082814446,0.0197980201979802,q,True
+geometry,RH-intact vs right controls,face_FFA_RH-intact_pt_vs_ctrl,patient_vs_control,house-word,-0.0286436362541866,0.945105489451055,q,False
+geometry,RH-intact vs right controls,face_FFA_RH-intact_pt_vs_ctrl,patient_vs_control,object-word,-0.2343816510703394,0.6584941505849414,q,False
+geometry,RH-intact vs right controls,house_PPA_strict_RH-intact_pt_vs_ctrl,omnibus,ALL,,0.1892291137869407,omnibus p,False
+geometry,RH-intact vs right controls,house_PPA_strict_RH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_PAIRS,-0.4761190372374883,0.2300769923007699,p,False
+geometry,RH-intact vs right controls,house_PPA_strict_RH-intact_pt_vs_ctrl,patient_vs_control,face-house,-0.1425669754561441,0.8865913408659134,q,False
+geometry,RH-intact vs right controls,house_PPA_strict_RH-intact_pt_vs_ctrl,patient_vs_control,face-object,0.135078905044941,0.8865913408659134,q,False
+geometry,RH-intact vs right controls,house_PPA_strict_RH-intact_pt_vs_ctrl,patient_vs_control,face-word,-0.2509934032938589,0.8865913408659134,q,False
+geometry,RH-intact vs right controls,house_PPA_strict_RH-intact_pt_vs_ctrl,patient_vs_control,house-object,0.0145515726366955,0.971002899710029,q,False
+geometry,RH-intact vs right controls,house_PPA_strict_RH-intact_pt_vs_ctrl,patient_vs_control,house-word,-0.6935801178714355,0.2486751324867513,q,False
+geometry,RH-intact vs right controls,house_PPA_strict_RH-intact_pt_vs_ctrl,patient_vs_control,object-word,-0.9461550310918602,0.1187881211878812,q,False
+geometry,RH-intact vs right controls,object_LOC_RH-intact_pt_vs_ctrl,omnibus,ALL,,1.273263537772461e-06,omnibus p,True
+geometry,RH-intact vs right controls,object_LOC_RH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_PAIRS,-0.2436754428855494,0.5355464453554645,p,False
+geometry,RH-intact vs right controls,object_LOC_RH-intact_pt_vs_ctrl,patient_vs_control,face-house,0.5403961758530725,0.5147485251474853,q,False
+geometry,RH-intact vs right controls,object_LOC_RH-intact_pt_vs_ctrl,patient_vs_control,face-object,-0.0271957193868458,0.9416058394160584,q,False
+geometry,RH-intact vs right controls,object_LOC_RH-intact_pt_vs_ctrl,patient_vs_control,face-word,-0.2472054250821594,0.6362963703629637,q,False
+geometry,RH-intact vs right controls,object_LOC_RH-intact_pt_vs_ctrl,patient_vs_control,house-object,0.3738034787539652,0.5147485251474853,q,False
+geometry,RH-intact vs right controls,object_LOC_RH-intact_pt_vs_ctrl,patient_vs_control,house-word,-0.4271099593769677,0.5147485251474853,q,False
+geometry,RH-intact vs right controls,object_LOC_RH-intact_pt_vs_ctrl,patient_vs_control,object-word,-1.2438904873778251,0.0173982601739826,q,True
+geometry,RH-intact vs right controls,word_VWFA_RH-intact_pt_vs_ctrl,omnibus,ALL,,0.0024243021993119,omnibus p,True
+geometry,RH-intact vs right controls,word_VWFA_RH-intact_pt_vs_ctrl,group_main_effect,MEAN_OVER_PAIRS,-0.1927523081977237,0.6226377362263774,p,False
+geometry,RH-intact vs right controls,word_VWFA_RH-intact_pt_vs_ctrl,patient_vs_control,face-house,-0.0704368416196477,0.9995000499950004,q,False
+geometry,RH-intact vs right controls,word_VWFA_RH-intact_pt_vs_ctrl,patient_vs_control,face-object,0.2834885433970681,0.7142285771422857,q,False
+geometry,RH-intact vs right controls,word_VWFA_RH-intact_pt_vs_ctrl,patient_vs_control,face-word,0.0003424963004621,0.9995000499950004,q,False
+geometry,RH-intact vs right controls,word_VWFA_RH-intact_pt_vs_ctrl,patient_vs_control,house-object,0.4755972425049554,0.4563543645635436,q,False
+geometry,RH-intact vs right controls,word_VWFA_RH-intact_pt_vs_ctrl,patient_vs_control,house-word,-0.7075176127439758,0.233976602339766,q,False
+geometry,RH-intact vs right controls,word_VWFA_RH-intact_pt_vs_ctrl,patient_vs_control,object-word,-0.9508374266743912,0.1247875212478752,q,False
+geometry,LH-intact vs RH-intact,face_FFA_pt_LH_vs_RH,omnibus,ALL,,0.4076601932682641,omnibus p,False
+geometry,LH-intact vs RH-intact,face_FFA_pt_LH_vs_RH,group_main_effect,MEAN_OVER_PAIRS,0.3796110377670352,0.4042595740425957,p,False
+geometry,LH-intact vs RH-intact,face_FFA_pt_LH_vs_RH,patient_subgroup,face-house,0.600753606090639,0.5111488851114888,q,False
+geometry,LH-intact vs RH-intact,face_FFA_pt_LH_vs_RH,patient_subgroup,face-object,0.0617272487411561,0.8942105789421056,q,False
+geometry,LH-intact vs RH-intact,face_FFA_pt_LH_vs_RH,patient_subgroup,face-word,-0.2043845286014259,0.8942105789421056,q,False
+geometry,LH-intact vs RH-intact,face_FFA_pt_LH_vs_RH,patient_subgroup,house-object,0.5683121694451977,0.5111488851114888,q,False
+geometry,LH-intact vs RH-intact,face_FFA_pt_LH_vs_RH,patient_subgroup,house-word,0.5367646288135715,0.5111488851114888,q,False
+geometry,LH-intact vs RH-intact,face_FFA_pt_LH_vs_RH,patient_subgroup,object-word,0.0611843394758706,0.8942105789421056,q,False
+geometry,LH-intact vs RH-intact,house_PPA_strict_pt_LH_vs_RH,omnibus,ALL,,0.920737006055318,omnibus p,False
+geometry,LH-intact vs RH-intact,house_PPA_strict_pt_LH_vs_RH,group_main_effect,MEAN_OVER_PAIRS,-0.0989435881722206,0.8243175682431757,p,False
+geometry,LH-intact vs RH-intact,house_PPA_strict_pt_LH_vs_RH,patient_subgroup,face-house,-0.0434692499942691,0.9352064793520648,q,False
+geometry,LH-intact vs RH-intact,house_PPA_strict_pt_LH_vs_RH,patient_subgroup,face-object,-0.1790960022586038,0.9352064793520648,q,False
+geometry,LH-intact vs RH-intact,house_PPA_strict_pt_LH_vs_RH,patient_subgroup,face-word,0.185876178417962,0.9352064793520648,q,False
+geometry,LH-intact vs RH-intact,house_PPA_strict_pt_LH_vs_RH,patient_subgroup,house-object,0.0790959493550796,0.9352064793520648,q,False
+geometry,LH-intact vs RH-intact,house_PPA_strict_pt_LH_vs_RH,patient_subgroup,house-word,-0.0346409115500009,0.9352064793520648,q,False
+geometry,LH-intact vs RH-intact,house_PPA_strict_pt_LH_vs_RH,patient_subgroup,object-word,-0.4464856499794826,0.9352064793520648,q,False
+geometry,LH-intact vs RH-intact,object_LOC_pt_LH_vs_RH,omnibus,ALL,,0.1899827199079119,omnibus p,False
+geometry,LH-intact vs RH-intact,object_LOC_pt_LH_vs_RH,group_main_effect,MEAN_OVER_PAIRS,-0.1893585017595021,0.6739326067393261,p,False
+geometry,LH-intact vs RH-intact,object_LOC_pt_LH_vs_RH,patient_subgroup,face-house,0.0425802205618114,0.9252074792520748,q,False
+geometry,LH-intact vs RH-intact,object_LOC_pt_LH_vs_RH,patient_subgroup,face-object,-0.2295306468253514,0.9252074792520748,q,False
+geometry,LH-intact vs RH-intact,object_LOC_pt_LH_vs_RH,patient_subgroup,face-word,-0.0490480870411712,0.9252074792520748,q,False
+geometry,LH-intact vs RH-intact,object_LOC_pt_LH_vs_RH,patient_subgroup,house-object,0.1006616010619811,0.9252074792520748,q,False
+geometry,LH-intact vs RH-intact,object_LOC_pt_LH_vs_RH,patient_subgroup,house-word,-0.2313279543229553,0.9252074792520748,q,False
+geometry,LH-intact vs RH-intact,object_LOC_pt_LH_vs_RH,patient_subgroup,object-word,-0.5263790299254841,0.9252074792520748,q,False
+geometry,LH-intact vs RH-intact,word_VWFA_pt_LH_vs_RH,omnibus,ALL,,0.1232110740536085,omnibus p,False
+geometry,LH-intact vs RH-intact,word_VWFA_pt_LH_vs_RH,group_main_effect,MEAN_OVER_PAIRS,0.219785027600411,0.6259374062593741,p,False
+geometry,LH-intact vs RH-intact,word_VWFA_pt_LH_vs_RH,patient_subgroup,face-house,0.1901386806846222,0.8072792720727928,q,False
+geometry,LH-intact vs RH-intact,word_VWFA_pt_LH_vs_RH,patient_subgroup,face-object,0.5383565901358575,0.6551344865513449,q,False
+geometry,LH-intact vs RH-intact,word_VWFA_pt_LH_vs_RH,patient_subgroup,face-word,0.4712024011708942,0.6551344865513449,q,False
+geometry,LH-intact vs RH-intact,word_VWFA_pt_LH_vs_RH,patient_subgroup,house-object,0.4454655492822548,0.6551344865513449,q,False
+geometry,LH-intact vs RH-intact,word_VWFA_pt_LH_vs_RH,patient_subgroup,house-word,0.0756868966715165,0.8643135686431357,q,False
+geometry,LH-intact vs RH-intact,word_VWFA_pt_LH_vs_RH,patient_subgroup,object-word,-0.3553393119459553,0.6578342165783422,q,False

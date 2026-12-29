@@ -1,0 +1,6 @@
+cluster,contrast,vox,mm3,pct_otc,peak_mni,peak_t,p_fwe,ho_label
+word_R,pt>ctrl,507,4056,4.4,"[50,-66,-12]",8.53,0.0004,"Lateral Occipital Cortex, inferior division"
+house_R,ctrl>pt,441,3528,3.8,"[28,-40,-6]",3.84,0.0122,Lingual Gyrus
+object_L,ctrl>pt,389,3112,3.4,"[-28,-42,-20]",3.97,0.0087,"Temporal Fusiform Cortex, posterior division"
+object_R,ctrl>pt,24,192,0.2,"[32,-42,-12]",3.57,0.0211,Temporal Occipital Fusiform Cortex
+house_L,ctrl>pt,14,112,0.1,"[-36,-78,26]",3.03,0.0382,"Lateral Occipital Cortex, superior division"
