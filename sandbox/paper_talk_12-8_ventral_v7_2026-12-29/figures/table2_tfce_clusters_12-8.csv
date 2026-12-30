@@ -1,0 +1,9 @@
+cluster,contrast,vox,mm3,pct_otc,peak_mni,peak_t,p_fwe,ho_label
+house_R,ctrl>pt,1158,9264,15.2,"[26,-72,-4]",3.99,0.0002,Occipital Fusiform Gyrus
+word_R,pt>ctrl,962,7696,12.7,"[50,-66,-12]",8.53,0.0003,"Lateral Occipital Cortex, inferior division"
+object_L,ctrl>pt,636,5088,8.7,"[-28,-42,-20]",3.97,0.0018,"Temporal Fusiform Cortex, posterior division"
+object_R,ctrl>pt,162,1296,2.1,"[32,-42,-12]",3.57,0.0068,Temporal Occipital Fusiform Cortex
+face_R,ctrl>pt,158,1264,2.1,"[44,-42,-22]",3.13,0.0032,Temporal Occipital Fusiform Cortex
+house_L,ctrl>pt,43,344,0.6,"[-18,-34,-14]",3.64,0.027,"Parahippocampal Gyrus, posterior division"
+face_L,pt>ctrl,25,200,0.3,"[-28,-76,-4]",5.53,0.0131,Occipital Fusiform Gyrus
+word_L,ctrl>pt,20,160,0.3,"[-38,-90,-6]",3.09,0.0224,"Lateral Occipital Cortex, inferior division"

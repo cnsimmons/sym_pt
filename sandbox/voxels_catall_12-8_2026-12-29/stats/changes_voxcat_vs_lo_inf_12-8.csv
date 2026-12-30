@@ -1,0 +1,6 @@
+measure,model,comparison,hemi,level,v_old,v_new,cohens_d_old,cohens_d_new,changed
+selective_voxels,LH-intact_pt_vs_ctrl,patient_vs_control,l,house_PPA_strict,0.0887911208879112,0.0127987201279872,-0.6147834969015658,-0.9230652279323706,significance
+selective_voxels,LH-intact_pt_vs_ctrl,patient_vs_control,l,word_VWFA,0.0887911208879112,0.0478618804786188,-0.6662767494868284,-0.7145112381239173,significance
+selective_voxels,ctrl_LvsR,control_asymmetry,lr,house_PPA_strict,0.078658800786588,0.040662600406626,-0.4454736137004801,-0.5154720145298921,significance
+selective_voxels,pt_LH_vs_RH,patient_subgroup,lr,house_PPA_strict,0.6868646468686465,0.9316068393160684,0.304173343208284,-0.0735579031633866,direction
+selective_voxels,pt_LH_vs_RH,patient_subgroup,lr,object_LOC,0.8628137186281372,0.9316068393160684,-0.0796927878702494,0.038350104072718,direction

@@ -1,0 +1,7 @@
+205 rows compared (peak_distance, peak_selectivity, selective_voxels, distinctiveness, geometry); 0 in only one file; 3 changed significance, 2 changed direction
+  selective_voxels  LH-intact_pt_vs_ctrl               patient_vs_control  house_PPA_strict    .089 -> .013    d -0.61 -> -0.92   significance
+  selective_voxels  LH-intact_pt_vs_ctrl               patient_vs_control  word_VWFA           .089 -> .048    d -0.67 -> -0.71   significance
+  selective_voxels  ctrl_LvsR                          control_asymmetry   house_PPA_strict    .079 -> .041    d -0.45 -> -0.52   significance
+  selective_voxels  pt_LH_vs_RH                        patient_subgroup    house_PPA_strict    .687 -> .932    d +0.30 -> -0.07   direction
+  selective_voxels  pt_LH_vs_RH                        patient_subgroup    object_LOC          .863 -> .932    d -0.08 -> +0.04   direction
+saved /user_data/csimmon2/git_repos/sym_pt/sandbox/voxels_catall_12-8_2026-12-29/stats/changes_catall_vs_talk_11-8.csv

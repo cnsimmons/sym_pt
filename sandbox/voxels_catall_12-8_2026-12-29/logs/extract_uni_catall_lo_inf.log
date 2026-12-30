@@ -1,0 +1,24 @@
+uni_catall_lo_inf: BASE_DIR /user_data/csimmon2/sym_pt_rerun; word ROIs (9, False); 71 sessions
+Patients: 26, Controls: 40, Total: 66
+Sum-selec: z>2.326; reporting sum_selec_norm, mean_act, volume
+Categories: ['face_FFA', 'face_STS', 'house_PPA', 'house_TOS', 'object_pF', 'object_LOC', 'word_VWFA', 'word_STG', 'word_pSTG_liu', 'word_IFG', 'evc', 'house_PPA_strict', 'object_LOC_inf']
+
+[1/66] control001 (0s)[2/66] OTC004 (22s)[3/66] OTC005 (47s)[4/66] OTC008 (60s)[5/66] OTC010 (81s)[6/66] control016 (102s)[7/66] control018 (124s)[8/66] OTC021 (146s)[9/66] control022 (166s)[10/66] control023 (188s)[11/66] control025 (209s)[12/66] control026 (231s)[13/66] control027 (252s)[14/66] control028 (274s)[15/66] control029 (296s)[16/66] control031 (318s)[17/66] control034 (340s)[18/66] control035 (361s)[19/66] control036 (383s)[20/66] control037 (405s)[21/66] control038 (426s)[22/66] OTC039 (449s)[23/66] control040 (461s)[24/66] control041 (485s)[25/66] control043 (507s)[26/66] OTC044 (529s)[27/66] control052 (540s)[28/66] control054 (562s)[29/66] control057 (584s)[30/66] control058 (605s)[31/66] control059 (627s)[32/66] control062 (649s)[33/66] control064 (671s)[34/66] control065 (692s)[35/66] OTC066 (714s)[36/66] control067 (726s)[37/66] control068 (747s)[38/66] OTC069 (769s)[39/66] control071 (781s)[40/66] OTC074 (803s)[41/66] OTC075 (814s)[42/66] OTC076 (826s)[43/66] OTC077 (837s)[44/66] OTC078 (849s)[45/66] OTC079 (860s)[46/66] OTC082 (881s)[47/66] control083 (893s)[48/66] control084 (913s)[49/66] control085 (935s)[50/66] control087 (955s)[51/66] control088 (977s)[52/66] OTC089 (999s)[53/66] OTC090 (1010s)[54/66] OTC091 (1022s)[55/66] OTC092 (1033s)[56/66] control093 (1045s)[57/66] control094 (1067s)[58/66] control095 (1088s)[59/66] control096 (1110s)[60/66] control097 (1131s)[61/66] OTC098 (1153s)[62/66] OTC099 (1164s)[63/66] OTC101 (1176s)[64/66] OTC108 (1188s)[65/66] OTC109 (1199s)[66/66] OTC137 (1211s)
+Saved: /user_data/csimmon2/git_repos/sym_pt/sandbox/voxels_catall_12-8_2026-12-29/extract/uni_catall_lo_inf/univariate_v1.csv (1438 rows, 66 subjects)
+
+ROI × hemi coverage:
+hemi               l   r
+category                
+evc               54  52
+face_FFA          54  52
+face_STS          54  52
+house_PPA         54  52
+house_PPA_strict  54  52
+house_TOS         54  52
+object_LOC        54  52
+object_LOC_inf    54  52
+object_pF         54  52
+word_IFG          51  50
+word_STG          54  52
+word_VWFA         54  52
+word_pSTG_liu     54  52
