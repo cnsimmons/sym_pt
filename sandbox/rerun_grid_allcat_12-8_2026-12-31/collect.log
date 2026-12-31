@@ -1,0 +1,30 @@
+2 of 2 runs present
+record run against V3:
+  |LI|    spec reproducing V3: 'cont  |LI| z>2.33'  (8 of 8 cells)   others: 'cont  |LI| z>1.96' 0
+  binary  spec reproducing V3: 'binA  word+face | house+object'  (8 of 8 cells)   others: 'binB  word | face+house+object' 0, 'binC  word+face+house | object' 0
+
+Table 2  (peak selectivity; V3 signs)
+version                             P0_record | A0_record       allcat | pt_excl
+comparison                   column                                             
+LH ctrl vs RH ctrl           |LI|    b = -0.38, p = 0.578   b = +8.54, p = 0.000
+                             binary  b = -0.36, p = 0.241   b = +1.16, p = 0.032
+LH-intact pt vs LH ctrl      |LI|    b = +6.91, p = 0.012   b = -0.16, p = 0.949
+                             binary  b = +1.30, p = 0.037   b = +0.53, p = 0.469
+RH-intact pt vs RH ctrl      |LI|    b = +4.95, p = 0.131  b = +10.83, p = 0.000
+                             binary  b = +0.98, p = 0.232   b = +2.59, p = 0.006
+LH-intact pt vs RH-intact pt |LI|    b = +3.01, p = 0.463   b = -2.45, p = 0.382
+                             binary  b = -0.08, p = 0.933   b = -0.90, p = 0.356
+
+Table 4  (between-category similarity, own-category pairs; V3 signs)
+version                             P0_record | A0_record      allcat | pt_excl
+comparison                   column                                            
+LH ctrl vs RH ctrl           |LI|    b = +0.51, p = 0.003  b = +0.33, p = 0.178
+                             binary  b = +0.22, p = 0.000  b = +0.10, p = 0.241
+LH-intact pt vs LH ctrl      |LI|    b = -0.50, p = 0.349  b = -0.01, p = 0.967
+                             binary  b = -0.18, p = 0.108  b = -0.08, p = 0.467
+RH-intact pt vs RH ctrl      |LI|    b = +1.02, p = 0.066  b = +0.02, p = 0.960
+                             binary  b = +0.18, p = 0.138  b = -0.07, p = 0.593
+LH-intact pt vs RH-intact pt |LI|    b = -0.10, p = 0.882  b = +0.30, p = 0.540
+                             binary  b = -0.06, p = 0.671  b = +0.08, p = 0.540
+
+saved: /user_data/csimmon2/git_repos/sym_pt/sandbox/rerun_grid_allcat_12-8_2026-12-31/tables_2_4_by_version.csv

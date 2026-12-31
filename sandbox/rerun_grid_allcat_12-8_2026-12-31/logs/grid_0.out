@@ -1,0 +1,234 @@
+allcat x pt_excl: exclusions ['sub-010', 'sub-017', 'sub-027', 'sub-075', 'sub-076', 'sub-078', 'sub-082', 'sub-084']
+ROIs: ['object_LOC', 'house_PPA_strict', 'face_FFA', 'word_VWFA']
+age cap: 23.0   permutations: 5000
+comparisons: [1, 2, 3, 4, 5, 6]  (primary [1, 2, 3], rest supplemental)
+DV transform: none
+all measures oriented so HIGHER = MORE selective / MORE distinct
+beta < 0  =  the first-named category set is relatively MORE affected in GROUP B
+           (for continuous specs: more lateralized categories relatively more affected)
+  [peak_z] age > 23 excluded — controls ['sub-095', 'sub-096'], patients ['sub-091']
+
+==============================================================================
+MEASURE: peak_z
+
+  1. A = LH ctrl        B = LH-intact pt
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      +0.530   0.4691  36  12
+     binB  word | face+house+object      -0.406   0.6909  36  12
+     binC  word+face+house | object      +1.498   0.0556  36  12
+     cont  |LI| z>1.96                   +0.064   0.9832  36  12
+     cont  |LI| z>2.33                   -0.161   0.9486  36  12
+     rank  word>face>object=house        +0.109   0.7578  36  12
+     sign  LI toward lost side z>2.33    +2.391   0.2719  36  12
+     sign  LI toward lost side, thr-free    +1.977   0.2529  36  12
+
+  2. A = RH ctrl        B = RH-intact pt
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      +2.591   0.0058  36   8 *
+     binB  word | face+house+object      +3.918   0.0002  36   8 *
+     binC  word+face+house | object      +1.758   0.0602  36   8
+     cont  |LI| z>1.96                  +11.430   0.0002  36   8 *
+     cont  |LI| z>2.33                  +10.829   0.0002  36   8 *
+     rank  word>face>object=house        +1.517   0.0002  36   8 *
+     sign  LI toward lost side z>2.33    +5.894   0.0172  36   8 *
+     sign  LI toward lost side, thr-free    +4.510   0.0216  36   8 *
+
+  3. A = LH-intact pt   B = RH-intact pt
+     (patient-group x category; no control reference)
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      +0.903   0.3561  12   8
+     binB  word | face+house+object      +0.684   0.5301  12   8
+     binC  word+face+house | object      +0.841   0.3679  12   8
+     cont  |LI| z>1.96                   +2.685   0.3625  12   8
+     cont  |LI| z>2.33                   +2.450   0.3821  12   8
+     rank  word>face>object=house        +0.415   0.3349  12   8
+     sign  LI toward lost side z>2.33    +0.372   0.8816  12   8
+     sign  LI toward lost side, thr-free    +0.230   0.9064  12   8
+
+  4. A = RH ctrl        B = LH-intact pt  [crossed]   [SUPPLEMENTAL]
+     (crossed hemispheres; confounded with normal asymmetry — read against comparison 6)
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      +1.688   0.0252  36  12 *
+     binB  word | face+house+object      +3.234   0.0002  36  12 *
+     binC  word+face+house | object      +0.916   0.2176  36  12
+     cont  |LI| z>1.96                   +8.745   0.0002  36  12 *
+     cont  |LI| z>2.33                   +8.379   0.0002  36  12 *
+     rank  word>face>object=house        +1.102   0.0002  36  12 *
+     sign  LI toward lost side z>2.33    -5.522   0.0028  36  12 *
+     sign  LI toward lost side, thr-free    -4.281   0.0050  36  12 *
+
+  5. A = LH ctrl        B = RH-intact pt  [crossed]   [SUPPLEMENTAL]
+     (crossed hemispheres; confounded with normal asymmetry — read against comparison 6)
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      +1.433   0.1116  36   8
+     binB  word | face+house+object      +0.278   0.8360  36   8
+     binC  word+face+house | object      +2.339   0.0118  36   8 *
+     cont  |LI| z>1.96                   +2.750   0.4033  36   8
+     cont  |LI| z>2.33                   +2.289   0.4703  36   8
+     rank  word>face>object=house        +0.524   0.2344  36   8
+     sign  LI toward lost side z>2.33    -2.019   0.4691  36   8
+     sign  LI toward lost side, thr-free    -1.748   0.4257  36   8
+
+  6. A = LH ctrl        B = RH ctrl       [paired]   [SUPPLEMENTAL]
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      -1.158   0.0324  36  36 *
+     binB  word | face+house+object      -3.640   0.0002  36  36 *
+     binC  word+face+house | object      +0.582   0.2973  36  36
+     cont  |LI| z>1.96                   -8.681   0.0002  36  36 *
+     cont  |LI| z>2.33                   -8.541   0.0002  36  36 *
+     rank  word>face>object=house        -0.993   0.0002  36  36 *
+     sign  LI toward lost side z>2.33    +7.913   0.0002  36  36 *
+     sign  LI toward lost side, thr-free    +6.258   0.0002  36  36 *
+  [distinctiveness] age > 23 excluded — controls ['sub-095', 'sub-096'], patients ['sub-091']
+
+==============================================================================
+MEASURE: distinctiveness
+
+  1. A = LH ctrl        B = LH-intact pt
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      +0.083   0.4669  36  12
+     binB  word | face+house+object      -0.047   0.6699  36  12
+     binC  word+face+house | object      +0.093   0.4881  36  12
+     cont  |LI| z>1.96                   +0.037   0.9180  36  12
+     cont  |LI| z>2.33                   +0.013   0.9674  36  12
+     rank  word>face>object=house        +0.020   0.7175  36  12
+     sign  LI toward lost side z>2.33    +0.219   0.2448  36  12
+     sign  LI toward lost side, thr-free    +0.180   0.2320  36  12
+
+  2. A = RH ctrl        B = RH-intact pt
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      +0.069   0.5931  36   8
+     binB  word | face+house+object      -0.056   0.7097  36   8
+     binC  word+face+house | object      +0.053   0.7886  36   8
+     cont  |LI| z>1.96                   -0.002   0.9968  36   8
+     cont  |LI| z>2.33                   -0.020   0.9600  36   8
+     rank  word>face>object=house        +0.014   0.8232  36   8
+     sign  LI toward lost side z>2.33    -0.198   0.4697  36   8
+     sign  LI toward lost side, thr-free    -0.161   0.4665  36   8
+
+  3. A = LH-intact pt   B = RH-intact pt
+     (patient-group x category; no control reference)
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      +0.084   0.5403  12   8
+     binB  word | face+house+object      +0.095   0.5871  12   8
+     binC  word+face+house | object      -0.055   0.7229  12   8
+     cont  |LI| z>1.96                   +0.307   0.5471  12   8
+     cont  |LI| z>2.33                   +0.296   0.5399  12   8
+     rank  word>face>object=house        +0.044   0.5313  12   8
+     sign  LI toward lost side z>2.33    +0.216   0.4891  12   8
+     sign  LI toward lost side, thr-free    +0.171   0.4851  12   8
+
+  4. A = RH ctrl        B = LH-intact pt  [crossed]   [SUPPLEMENTAL]
+     (crossed hemispheres; confounded with normal asymmetry — read against comparison 6)
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      -0.015   0.8980  36  12
+     binB  word | face+house+object      -0.151   0.2783  36  12
+     binC  word+face+house | object      +0.107   0.4783  36  12
+     cont  |LI| z>1.96                   -0.309   0.4569  36  12
+     cont  |LI| z>2.33                   -0.316   0.4185  36  12
+     rank  word>face>object=house        -0.030   0.6015  36  12
+     sign  LI toward lost side z>2.33    +0.414   0.0994  36  12
+     sign  LI toward lost side, thr-free    +0.333   0.0968  36  12
+
+  5. A = LH ctrl        B = RH-intact pt  [crossed]   [SUPPLEMENTAL]
+     (crossed hemispheres; confounded with normal asymmetry — read against comparison 6)
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      +0.167   0.2036  36   8
+     binB  word | face+house+object      +0.048   0.6459  36   8
+     binC  word+face+house | object      +0.038   0.8096  36   8
+     cont  |LI| z>1.96                   +0.343   0.3705  36   8
+     cont  |LI| z>2.33                   +0.308   0.3843  36   8
+     rank  word>face>object=house        +0.064   0.2731  36   8
+     sign  LI toward lost side z>2.33    -0.003   0.9886  36   8
+     sign  LI toward lost side, thr-free    -0.009   0.9568  36   8
+
+  6. A = LH ctrl        B = RH ctrl       [paired]   [SUPPLEMENTAL]
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      +0.098   0.2414  36  36
+     binB  word | face+house+object      +0.104   0.1986  36  36
+     binC  word+face+house | object      -0.014   0.9002  36  36
+     cont  |LI| z>1.96                   +0.346   0.1898  36  36
+     cont  |LI| z>2.33                   +0.329   0.1782  36  36
+     rank  word>face>object=house        +0.050   0.1966  36  36
+     sign  LI toward lost side z>2.33    -0.195   0.1736  36  36
+     sign  LI toward lost side, thr-free    -0.153   0.1824  36  36
+  [geometry] age > 23 excluded — controls ['sub-095', 'sub-096'], patients ['sub-091']
+
+==============================================================================
+MEASURE: geometry
+  unit = subject x ROI x pair (6 pairs); ROI and pair dummies included
+
+  1. A = LH ctrl        B = LH-intact pt
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      +0.095   0.3605  36  12
+     binB  word | face+house+object      +0.014   0.8962  36  12
+     binC  word+face+house | object      -0.050   0.5471  36  12
+     cont  |LI| z>1.96                   +0.167   0.6127  36  12
+     cont  |LI| z>2.33                   +0.153   0.6209  36  12
+     rank  word>face>object=house        +0.034   0.4855  36  12
+     sign  LI toward lost side z>2.33    -0.029   0.8788  36  12
+     sign  LI toward lost side, thr-free    -0.023   0.8812  36  12
+
+  2. A = RH ctrl        B = RH-intact pt
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      -0.399   0.0010  36   8 *
+     binB  word | face+house+object      -0.777   0.0002  36   8 *
+     binC  word+face+house | object      -0.058   0.5359  36   8
+     cont  |LI| z>1.96                   -2.085   0.0002  36   8 *
+     cont  |LI| z>2.33                   -2.011   0.0002  36   8 *
+     rank  word>face>object=house        -0.262   0.0002  36   8 *
+     sign  LI toward lost side z>2.33    -1.467   0.0002  36   8 *
+     sign  LI toward lost side, thr-free    -1.147   0.0002  36   8 *
+
+  3. A = LH-intact pt   B = RH-intact pt
+     (patient-group x category; no control reference)
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      -0.160   0.2362  12   8
+     binB  word | face+house+object      -0.280   0.0830  12   8
+     binC  word+face+house | object      +0.137   0.3015  12   8
+     cont  |LI| z>1.96                   -0.769   0.0576  12   8
+     cont  |LI| z>2.33                   -0.752   0.0540  12   8
+     rank  word>face>object=house        -0.100   0.0812  12   8
+     sign  LI toward lost side z>2.33    -0.653   0.0836  12   8
+     sign  LI toward lost side, thr-free    -0.519   0.0872  12   8
+
+  4. A = RH ctrl        B = LH-intact pt  [crossed]   [SUPPLEMENTAL]
+     (crossed hemispheres; confounded with normal asymmetry — read against comparison 6)
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      -0.239   0.0086  36  12 *
+     binB  word | face+house+object      -0.497   0.0016  36  12 *
+     binC  word+face+house | object      -0.194   0.0180  36  12 *
+     cont  |LI| z>1.96                   -1.316   0.0008  36  12 *
+     cont  |LI| z>2.33                   -1.260   0.0010  36  12 *
+     rank  word>face>object=house        -0.163   0.0012  36  12 *
+     sign  LI toward lost side z>2.33    +0.814   0.0046  36  12 *
+     sign  LI toward lost side, thr-free    +0.628   0.0048  36  12 *
+
+  5. A = LH ctrl        B = RH-intact pt  [crossed]   [SUPPLEMENTAL]
+     (crossed hemispheres; confounded with normal asymmetry — read against comparison 6)
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      -0.064   0.6179  36   8
+     binB  word | face+house+object      -0.266   0.0342  36   8 *
+     binC  word+face+house | object      +0.087   0.3615  36   8
+     cont  |LI| z>1.96                   -0.602   0.1276  36   8
+     cont  |LI| z>2.33                   -0.599   0.1106  36   8
+     rank  word>face>object=house        -0.066   0.2601  36   8
+     sign  LI toward lost side z>2.33    -0.624   0.0102  36   8 *
+     sign  LI toward lost side, thr-free    -0.496   0.0100  36   8 *
+
+  6. A = LH ctrl        B = RH ctrl       [paired]   [SUPPLEMENTAL]
+     specification                         beta        p  nA  nB
+     binA  word+face | house+object      +0.334   0.0002  36  36 *
+     binB  word | face+house+object      +0.511   0.0002  36  36 *
+     binC  word+face+house | object      +0.145   0.0102  36  36 *
+     cont  |LI| z>1.96                   +1.483   0.0002  36  36 *
+     cont  |LI| z>2.33                   +1.412   0.0002  36  36 *
+     rank  word>face>object=house        +0.197   0.0002  36  36 *
+     sign  LI toward lost side z>2.33    -0.843   0.0002  36  36 *
+     sign  LI toward lost side, thr-free    -0.651   0.0002  36  36 *
+
+==============================================================================
+TFCE: no subject x category value exists, so it cannot take this form. Report the existing cluster table instead.
+
+Wrote /user_data/csimmon2/git_repos/sym_pt/sandbox/rerun_grid_allcat_12-8_2026-12-31/grid_allcat__pt_excl.csv  (144 cells)
+wrote /user_data/csimmon2/git_repos/sym_pt/sandbox/rerun_grid_allcat_12-8_2026-12-31/grid_allcat__pt_excl.csv

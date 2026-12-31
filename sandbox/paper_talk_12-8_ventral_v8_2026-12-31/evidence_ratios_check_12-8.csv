@@ -1,0 +1,5 @@
+test,group,er_first_run,er_recheck,n_obs,div_full,k07_full,div_null,k07_null,dse
+category x hemisphere | peak selectivity,patients,0.0368138788171325,0.019165113555993003,80,0,1,0,1,1.239657623936978
+category x hemisphere | selective voxel count,patients,0.07696453453601913,0.10993912008410528,80,0,1,0,1,1.9494808790007931
+category x hemisphere | preferred-category similarity,patients,0.0554866541005413,0.06087410172782594,80,0,0,0,0,1.2232779176960185
+pair x hemisphere | LO,patients,0.0316717675924317,0.027825682038061458,120,0,0,0,0,2.806823010726772

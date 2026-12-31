@@ -1,0 +1,4 @@
+group,n,mean,sd,min,max
+"controls, first session",36,13.87222222222222,3.9816235820587496,7.46,21.69
+"patients, first post-op session",20,15.078,3.421682565485491,7.8,19.78
+"patients, analysed session (last)",20,15.627,3.054284479908597,7.8,19.78

@@ -1,0 +1,15 @@
+test,group,n_subjects,evidence_ratio
+category x hemisphere | peak selectivity,controls,36,50565572.05752169
+category x hemisphere | peak selectivity,patients,20,0.0368138788171325
+category x hemisphere | selective voxel count,controls,36,32806402417.571056
+category x hemisphere | selective voxel count,patients,20,0.07696453453601913
+category x hemisphere | preferred-category similarity,controls,36,0.1385250509744191
+category x hemisphere | preferred-category similarity,patients,20,0.0554866541005413
+pair x hemisphere | VWFA,controls,36,1196044.2319149
+pair x hemisphere | VWFA,patients,20,0.2534333647794132
+pair x hemisphere | FFA,controls,36,277.2589809886448
+pair x hemisphere | FFA,patients,20,0.19331520384015205
+pair x hemisphere | PPA,controls,36,73617.9797060613
+pair x hemisphere | PPA,patients,20,0.2373606184658117
+pair x hemisphere | LO,controls,36,0.3630712345721044
+pair x hemisphere | LO,patients,20,0.0316717675924317

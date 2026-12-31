@@ -1,0 +1,21 @@
+
+SQRT: transform applied before ComBat to: ['sum_selec_norm', 'volume']
+SQRT: these columns are written on the SQRT scale (NOT back-transformed)
+
+[LH] 54 subjects x 12 ROIs x 4 measures
+  24 NaN cells imputed for fit (originals restored after)
+  site gap : 1.439 -> 0.976
+  group gap: 3.402 -> 3.450
+  SQRT sum_selec_norm: 0/645 harmonized cells < 0 on sqrt scale
+  SQRT volume: 0/645 harmonized cells < 0 on sqrt scale
+
+[RH] 52 subjects x 12 ROIs x 4 measures
+  13 NaN cells imputed for fit (originals restored after)
+  site gap : 1.637 -> 0.926
+  group gap: 3.477 -> 3.442
+  SQRT sum_selec_norm: 3/622 harmonized cells < 0 on sqrt scale
+  SQRT volume: 2/622 harmonized cells < 0 on sqrt scale
+
+Wrote /user_data/csimmon2/git_repos/sym_pt/sandbox/voxels_catall_12-8_2026-12-29/harmonized/catall_lo_inf_lx/univariate_v1_harmonized_sqrt.csv
+SQRT: sum_selec_norm is on the SQRT scale. Run tests on these values; square medians only for descriptive reporting. Cohen's d is in sqrt units and is NOT comparable to the untransformed harmonized d.
+Next: run 05_stats with UNIVAR_CSV pointed at univariate_v1_harmonized_sqrt.csv for the with/without comparison.

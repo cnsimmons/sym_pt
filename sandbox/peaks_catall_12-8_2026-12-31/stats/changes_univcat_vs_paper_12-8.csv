@@ -1,0 +1,8 @@
+measure,model,comparison,hemi,level,v_old,v_new,cohens_d_old,cohens_d_new,changed
+peak_distance,RH-intact_pt_vs_ctrl,patient_vs_control,r,face_FFA,0.873912608739126,0.7056294370562943,0.1828251711271556,-0.1562078068812461,direction
+peak_distance,RH-intact_pt_vs_ctrl,patient_vs_control,r,house_PPA_strict,0.022997700229977,0.0743925607439256,1.2401175714346004,1.1148862725498652,significance
+peak_distance,RH-intact_pt_vs_ctrl,patient_vs_control,r,object_LOC,0.0123987601239876,0.7056294370562943,1.3040006271842823,0.2273563216920343,significance
+peak_distance,RH-intact_pt_vs_ctrl,patient_vs_control,r,word_VWFA,0.95000499950005,0.7056294370562943,-0.0240413590887554,0.3333837426728308,direction
+peak_selectivity,LH-intact_pt_vs_ctrl,omnibus,l,ALL,0.0447754622286595,0.2876515167926354,,,significance
+peak_selectivity,RH-intact_pt_vs_ctrl,patient_vs_control,r,word_VWFA,0.1755824417558244,0.0071992800719928,0.8086993003519315,1.3133401939954337,significance
+peak_selectivity,RH-intact_pt_vs_ctrl,omnibus,r,ALL,0.0755088329159424,0.0029646281255504,,,significance

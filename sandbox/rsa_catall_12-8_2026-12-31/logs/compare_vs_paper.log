@@ -1,0 +1,45 @@
+205 rows compared (peak_distance, peak_selectivity, selective_voxels, distinctiveness, geometry); 0 in only one file; 17 changed significance, 27 changed direction
+  distinctiveness   LH-intact_pt_vs_ctrl               group_main_effect   MEAN_OVER_ROIS      .530 -> .994    d +0.21 -> -0.00   direction
+  distinctiveness   ctrl_LvsR                          control_asymmetry   object_LOC          .530 -> .563    d -0.20 -> +0.17   direction
+  distinctiveness   ctrl_LvsR                          control_asymmetry   word_VWFA           .034 -> .244    d +0.62 -> +0.45   significance
+  distinctiveness   ctrl_LvsR                          omnibus             ALL                 .024 -> .368    d n/a -> n/a   significance
+  distinctiveness   pt_LH_vs_RH                        group_main_effect   MEAN_OVER_ROIS      .953 -> .743    d -0.03 -> +0.15   direction
+  distinctiveness   pt_LH_vs_RH                        patient_subgroup    object_LOC          .913 -> .710    d -0.16 -> +0.19   direction
+  distinctiveness   pt_LH_vs_RH                        patient_subgroup    word_VWFA           .913 -> .710    d -0.07 -> +0.30   direction
+  geometry          face_FFA_RH-intact_pt_vs_ctrl      patient_vs_control  house-object        .020 -> .086    d +1.16 -> +0.98   significance
+  geometry          face_FFA_ctrl_LvsR                 control_asymmetry   face-object         .983 -> .883    d +0.01 -> -0.08   direction
+  geometry          face_FFA_ctrl_LvsR                 control_asymmetry   object-word         .137 -> .020    d +0.48 -> +0.67   significance
+  geometry          face_FFA_pt_LH_vs_RH               patient_subgroup    face-object         .892 -> .909    d +0.06 -> -0.05   direction
+  geometry          face_FFA_pt_LH_vs_RH               patient_subgroup    object-word         .892 -> .909    d +0.06 -> -0.09   direction
+  geometry          house_PPA_strict_LH-intact_pt_vs_ctrl group_main_effect   MEAN_OVER_PAIRS     .695 -> .342    d -0.13 -> +0.32   direction
+  geometry          house_PPA_strict_LH-intact_pt_vs_ctrl patient_vs_control  face-house          .741 -> .899    d -0.29 -> +0.04   direction
+  geometry          house_PPA_strict_LH-intact_pt_vs_ctrl patient_vs_control  house-word          .741 -> .731    d -0.23 -> +0.23   direction
+  geometry          house_PPA_strict_RH-intact_pt_vs_ctrl omnibus             ALL                 .183 -> .002    d n/a -> n/a   significance
+  geometry          house_PPA_strict_RH-intact_pt_vs_ctrl patient_vs_control  house-word          .241 -> .037    d -0.70 -> -1.02   significance
+  geometry          house_PPA_strict_RH-intact_pt_vs_ctrl patient_vs_control  object-word         .119 -> .016    d -0.95 -> -1.23   significance
+  geometry          house_PPA_strict_ctrl_LvsR         control_asymmetry   house-object        .439 -> .024    d -0.22 -> -0.65   significance
+  geometry          object_LOC_RH-intact_pt_vs_ctrl    group_main_effect   MEAN_OVER_PAIRS     .441 -> .902    d -0.30 -> +0.05   direction
+  geometry          object_LOC_RH-intact_pt_vs_ctrl    patient_vs_control  face-word           .680 -> .978    d -0.27 -> +0.06   direction
+  geometry          object_LOC_RH-intact_pt_vs_ctrl    patient_vs_control  house-word          .556 -> .978    d -0.42 -> +0.07   direction
+  geometry          object_LOC_ctrl_LvsR               control_asymmetry   face-house          .630 -> .502    d -0.17 -> +0.25   direction
+  geometry          object_LOC_ctrl_LvsR               control_asymmetry   house-object        .311 -> .653    d -0.39 -> +0.10   direction
+  geometry          object_LOC_ctrl_LvsR               group_main_effect   MEAN_OVER_PAIRS     .661 -> .335    d -0.10 -> +0.22   direction
+  geometry          object_LOC_pt_LH_vs_RH             group_main_effect   MEAN_OVER_PAIRS     .978 -> .390    d -0.01 -> +0.40   direction
+  geometry          object_LOC_pt_LH_vs_RH             patient_subgroup    face-object         .957 -> .852    d -0.17 -> +0.09   direction
+  geometry          word_VWFA_RH-intact_pt_vs_ctrl     group_main_effect   MEAN_OVER_PAIRS     .626 -> .120    d -0.19 -> +0.61   direction
+  geometry          word_VWFA_RH-intact_pt_vs_ctrl     patient_vs_control  face-house          .999 -> .018    d -0.07 -> +1.19   significance + direction
+  geometry          word_VWFA_RH-intact_pt_vs_ctrl     patient_vs_control  house-object        .458 -> .018    d +0.47 -> +1.14   significance
+  geometry          word_VWFA_RH-intact_pt_vs_ctrl     patient_vs_control  house-word          .235 -> .931    d -0.71 -> +0.03   direction
+  geometry          word_VWFA_ctrl_LvsR                control_asymmetry   face-house          .765 -> .198    d +0.07 -> -0.33   direction
+  geometry          word_VWFA_ctrl_LvsR                control_asymmetry   face-word           .073 -> .042    d +0.54 -> +0.60   significance
+  geometry          word_VWFA_ctrl_LvsR                control_asymmetry   house-object        .210 -> .042    d -0.39 -> -0.62   significance
+  geometry          word_VWFA_ctrl_LvsR                control_asymmetry   house-word          .253 -> .737    d +0.32 -> -0.08   direction
+  geometry          word_VWFA_ctrl_LvsR                group_main_effect   MEAN_OVER_PAIRS     .399 -> .652    d +0.20 -> -0.11   direction
+  peak_distance     RH-intact_pt_vs_ctrl               patient_vs_control  face_FFA            .874 -> .706    d +0.18 -> -0.16   direction
+  peak_distance     RH-intact_pt_vs_ctrl               patient_vs_control  house_PPA_strict    .023 -> .074    d +1.24 -> +1.11   significance
+  peak_distance     RH-intact_pt_vs_ctrl               patient_vs_control  object_LOC          .012 -> .706    d +1.30 -> +0.23   significance
+  peak_distance     RH-intact_pt_vs_ctrl               patient_vs_control  word_VWFA           .950 -> .706    d -0.02 -> +0.33   direction
+  peak_selectivity  LH-intact_pt_vs_ctrl               omnibus             ALL                 .045 -> .288    d n/a -> n/a   significance
+  peak_selectivity  RH-intact_pt_vs_ctrl               omnibus             ALL                 .076 -> .003    d n/a -> n/a   significance
+  peak_selectivity  RH-intact_pt_vs_ctrl               patient_vs_control  word_VWFA           .176 -> .007    d +0.81 -> +1.31   significance
+saved /user_data/csimmon2/git_repos/sym_pt/sandbox/rsa_catall_12-8_2026-12-31/stats/changes_catall_vs_talk_11-8.csv

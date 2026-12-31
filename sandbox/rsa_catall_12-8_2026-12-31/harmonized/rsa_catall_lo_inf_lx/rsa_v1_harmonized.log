@@ -1,0 +1,19 @@
+
+[LH] 54 subjects
+  [distinct] 3 NaN cells imputed for fit (restored after)
+  [distinct] site gap : 0.084 -> 0.034
+  [distinct] group gap: 0.089 -> 0.090
+  [geometry] 18 NaN cells imputed for fit (restored after)
+  [geometry] site gap : 0.106 -> 0.048
+  [geometry] group gap: 0.130 -> 0.135
+
+[RH] 52 subjects
+  [distinct] 5 NaN cells imputed for fit (restored after)
+  [distinct] site gap : 0.100 -> 0.056
+  [distinct] group gap: 0.127 -> 0.128
+  [geometry] 30 NaN cells imputed for fit (restored after)
+  [geometry] site gap : 0.133 -> 0.077
+  [geometry] group gap: 0.146 -> 0.137
+
+Wrote /user_data/csimmon2/git_repos/sym_pt/sandbox/rsa_catall_12-8_2026-12-31/harmonized/rsa_catall_lo_inf_lx/rsa_v1_harmonized.csv
+Next: run 05_stats_harmony pointed at it (--rsa rsa_v1_harmonized.csv).
